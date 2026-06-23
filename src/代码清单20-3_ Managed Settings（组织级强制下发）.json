@@ -1,0 +1,14 @@
+{
+  "forceLoginMethod": "claudeai",
+  "forceLoginOrgUUID": "org-uuid-xxxx",
+  "permissions": {
+    "deny": [
+      "Bash(curl:* | sh)",
+      "Bash(wget:* | sh)",
+      "Read(/etc/**)",
+      "Read(~/.ssh/**)"
+    ]
+  },
+  "autoMemoryEnabled": false,
+  "claudeMd": "# 组织级强制规则\n- 任何写库操作必须经过 review\n- 严禁把客户数据贴入 prompt\n- 涉及 PII 字段请用占位符\n"
+}

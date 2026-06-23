@@ -1,0 +1,12 @@
+{
+  "scenes": {
+    "酒馆": {
+      "scene_id": "tavern",
+      "name": "酒馆",
+      "description": "热闹的酒馆，是冒险者交流信息的场所",
+      "exits": ["新手村"],
+      "items": [],
+      "npcs": []
+    }
+  }
+}

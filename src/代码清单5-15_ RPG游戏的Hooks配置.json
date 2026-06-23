@@ -1,0 +1,40 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "name": "save-file-protection",
+        "tool": "Rm",
+        "action": "confirm",
+        "config": {
+          "patterns": [
+            "data/saves/*",
+            "*.save",
+            "player-*.json"
+          ],
+          "message": "检测到存档文件删除操作，这可能导致玩家数据丢失。是否确认执行？"
+        }
+      },
+      {
+        "name": "operation-audit",
+        "tool": "*",
+        "action": "log",
+        "config": {
+          "log_file": "./audit-trail.log"
+        }
+      }
+    ],
+    "PreToolUse": [
+      {
+        "name": "pre-delete-check",
+        "tool": "Rm",
+        "action": "inspect",
+        "config": {
+          "always_confirm_patterns": [
+            "data/*",
+            "*.json"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Glob",
+      "Grep",
+      "Bash:npm *",
+      "Bash:npx *",
+      "Bash:node *",
+      "Bash:npx tsc",
+      "Bash:npx jest",
+      "Bash:node tests/*.js"
+    ],
+    "deny": [
+      "Bash:rm -rf",
+      "Bash:rm -rf ./data",
+      "Bash:chmod 777",
+      "Bash:sudo",
+      "Rm:data/saves/*",
+      "Rm:*.save"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "name": "delete-confirmation",
+        "tool": "Rm",
+        "action": "confirm",
+        "config": {
+          "always_confirm": true,
+          "message": "你正在删除文件，这可能是不可逆操作。确认继续吗？"
+        }
+      }
+    ],
+    "PostToolUse": [
+      {
+        "name": "save-backup-reminder",
+        "tool": "Write",
+        "action": "notify",
+        "config": {
+          "when_file_matches": "data/saves/*.json",
+          "message": "存档文件已修改。建议在测试前备份重要存档。"
+        }
+      },
+      {
+        "name": "operation-logger",
+        "tool": "*",
+        "action": "log",
+        "config": {
+          "log_file": "./.claude/audit-trail.log",
+          "include_timestamp": true
+        }
+      }
+    ]
+  },
+  "sandbox": {
+    "allowed_paths": [
+      ".",
+      "./src",
+      "./tests",
+      "./data",
+      "./data/scenes",
+      "./data/items",
+      "./data/enemies"
+    ],
+    "denied_paths": [
+      "~",
+      "/System",
+      "/usr",
+      "/var"
+    ]
+  }
+}

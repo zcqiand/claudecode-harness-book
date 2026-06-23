@@ -1,0 +1,11 @@
+{
+  "tool_constraints": {
+    "allowed_tools": ["Bash"],
+    "denied_tools": ["Write", "Rm"],
+    "constrained_bash": {
+      "allowed_commands": ["python3", "node", "ls", "cat"],
+      "denied_commands": ["rm", "dd", "mkfs", ":(){:|:&}:"],
+      "reasoning": "沙箱模式：只允许安全命令执行"
+    }
+  }
+}

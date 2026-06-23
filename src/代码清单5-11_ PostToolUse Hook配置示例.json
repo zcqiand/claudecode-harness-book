@@ -1,0 +1,23 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "name": "audit-trail",
+        "tool": "Bash",
+        "action": "log",
+        "config": {
+          "log_file": "./audit-trail.log",
+          "format": "json"
+        }
+      },
+      {
+        "name": "dangerous-operation-monitor",
+        "tool": "Rm",
+        "action": "confirm",
+        "config": {
+          "message": "检测到删除操作，是否确认？"
+        }
+      }
+    ]
+  }
+}

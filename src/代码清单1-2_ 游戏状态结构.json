@@ -1,0 +1,25 @@
+{
+  "player": {
+    "name": "勇者",
+    "class": "战士",
+    "hp": 100,
+    "max_hp": 100,
+    "attack": 15,
+    "defense": 10,
+    "inventory": ["铁剑", "治疗药水"],
+    "gold": 100
+  },
+  "location": "新手村",
+  "scenes": {
+    "新手村": {
+      "description": "宁静的小村庄，周围是茂密的森林",
+      "exits": ["森林", "酒馆"],
+      "items": [" деревянный 盾牌"]
+    },
+    "森林": {
+      "description": "阴森的森林深处，有哥布林出没",
+      "exits": ["新手村", "洞穴"],
+      "enemies": ["哥布林"]
+    }
+  }
+}

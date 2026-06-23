@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "name": "read-operation-log",
+        "tool": "Read",
+        "action": "log",
+        "config": {
+          "log_file": "./audit-trail.log"
+        }
+      }
+    ]
+  }
+}

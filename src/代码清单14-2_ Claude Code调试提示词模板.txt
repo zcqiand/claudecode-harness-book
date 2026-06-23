@@ -1,0 +1,27 @@
+## 问题描述
+报销单 EXP-2024-001 提交后，状态没有从 draft 变为 submitted，
+仍停留在 draft 状态。
+
+## 环境信息
+- 数据库：PostgreSQL 14.5
+- ORM：SQLAlchemy 2.0.23
+- 应用框架：Flask 3.0.1
+- Python：3.11.7
+
+## 错误信息
+[ERROR] 2024-01-15T10:23:45.123Z - expense_system - 状态转换失败
+  期望: draft -> submitted
+  实际: draft（无变化）
+  当前状态机: draft|submitted|approved|rejected
+
+## 已尝试的排查
+1. 检查数据库中该报销单状态：确认为 draft
+2. 检查提交时间戳 submitted_at：为 null（从未被设置）
+3. 检查调用链路：submit_expense_report 函数被调用了
+4. 检查权限：操作用户有提交权限
+
+## 最小可复现代码
+def submit_expense_report(report_id):
+    report = db.session.get(ExpenseReport, report_id)
+    report.status = "submitted"  # 状态直接赋值
+    db.session.commit()  # 提交后检查状态仍为 draft

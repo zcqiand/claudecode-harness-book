@@ -1,0 +1,11 @@
+{
+  "sandbox": {
+    "block_patterns": [
+      "rm -rf /",
+      "rm -rf /*",
+      ":(){ :|:& };:",  // Fork炸弹
+      "dd if=/dev/zero of=/dev/sda"  // 磁盘覆写
+    ],
+    "action": "deny"
+  }
+}

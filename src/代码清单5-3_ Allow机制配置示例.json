@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",           // 允许读取文件
+      "Write",          // 允许写入文件
+      "Bash:npm *",     // 允许执行npm命令
+      "Bash:npx *"      // 允许执行npx命令
+    ]
+  }
+}

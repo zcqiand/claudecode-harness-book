@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Bash"
+    ],
+    "deny": [
+      "Rm"
+    ]
+  }
+}

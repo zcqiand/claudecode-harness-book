@@ -1,0 +1,15 @@
+{
+  "sandbox": {
+    "allowed_paths": [
+      "./src",
+      "./tests",
+      "./data"
+    ],
+    "denied_paths": [
+      "~/*",
+      "/System",
+      "/usr/lib"
+    ],
+    "action": "restrict"
+  }
+}

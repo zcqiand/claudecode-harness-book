@@ -1,0 +1,6 @@
+{
+  "claudeMdExcludes": [
+    "packages/mobile/**/CLAUDE.md",
+    "packages/legacy/**/CLAUDE.md"
+  ]
+}

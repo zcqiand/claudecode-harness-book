@@ -1,0 +1,22 @@
+{
+  "hooks": {
+    "SessionStart": [
+      { "command": "scripts/load-project-context.sh" }
+    ],
+    "SessionEnd": [
+      { "command": "scripts/cleanup-tmp.sh" }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "command": "scripts/danger-cmd-guard.sh"
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit",
+        "command": "scripts/run-lint.sh"
+      }
+    ]
+  }
+}

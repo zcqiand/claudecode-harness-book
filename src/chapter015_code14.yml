@@ -1,0 +1,19 @@
+# CI/CD负责运行测试和收集结果
+- name: Run Tests
+  run: pytest tests/ --junitxml=results.xml
+
+# Claude Code负责分析测试失败原因（在测试失败时触发）
+- name: Claude Code Analysis
+  if: failure()
+  run: |
+    claude --print \
+      --system "你是一个调试专家，擅长分析测试失败原因" \
+      --prompt "分析以下测试失败的根本原因，提供修复建议：
+      
+      测试文件: tests/test_payment.py
+      失败信息: $(cat tests/test_payment.py.log)
+      
+      请给出：
+      1. 最可能的失败原因
+      2. 修复步骤
+      3. 需要注意的边界情况"

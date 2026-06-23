@@ -1,0 +1,1 @@
+claude -p --resume <session-id> --rewind-files <checkpoint-uuid>

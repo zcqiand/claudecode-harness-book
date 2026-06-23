@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Bash"
+    ],
+    "deny": [
+      "Rm",
+      "Bash:rm -rf",
+      "Bash:drop database"
+    ]
+  }
+}

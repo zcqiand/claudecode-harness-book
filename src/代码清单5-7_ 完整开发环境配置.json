@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Rm",
+      "Bash:npm *",
+      "Bash:npx *",
+      "Bash:git *",
+      "Bash:node *",
+      "Bash:python *"
+    ],
+    "deny": [
+      "Bash:rm -rf /",
+      "Bash:rm -rf /*",
+      "Bash:drop database",
+      "Bash:*|sudo",
+      "Bash:*|chmod 777"
+    ]
+  }
+}

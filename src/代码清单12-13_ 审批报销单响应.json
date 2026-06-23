@@ -1,0 +1,15 @@
+{
+    "id": "rpt-uuid-001",
+    "status": "approved",
+    "approval_record": {
+        "id": "approval-uuid-001",
+        "approver": {
+            "id": "user-uuid-002",
+            "username": "lisi"
+        },
+        "action": "approve",
+        "comment": "同意报销，请财务处理",
+        "created_at": "2024-03-17T14:00:00Z"
+    },
+    "message": "审批已完成"
+}

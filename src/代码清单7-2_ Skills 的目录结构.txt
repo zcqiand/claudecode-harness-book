@@ -1,0 +1,9 @@
+.claude/skills/
+├── code-review/
+│   └── SKILL.md
+├── release-notes/
+│   ├── SKILL.md
+│   └── templates/
+│       └── changelog-template.md
+└── api-design/
+    └── SKILL.md

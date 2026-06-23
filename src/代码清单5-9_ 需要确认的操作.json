@@ -1,0 +1,11 @@
+{
+  "sandbox": {
+    "confirm_patterns": [
+      "rm -rf *",
+      "git push --force",
+      "drop table",
+      "truncate"
+    ],
+    "action": "confirm"
+  }
+}

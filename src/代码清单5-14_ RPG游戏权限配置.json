@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Glob",
+      "Grep",
+      "Bash:npm *",
+      "Bash:npx *",
+      "Bash:node *",
+      "Bash:tsc",
+      "Bash:jest"
+    ],
+    "deny": [
+      "Bash:rm -rf",
+      "Bash:rm -r ./data",
+      "Rm:data/*.json",
+      "Rm:data/saves/*"
+    ]
+  }
+}
