@@ -1,0 +1,14 @@
+[
+  { content: "Scaffold pyproject.toml + 3 data JSON files",
+    status: "in_progress",
+    activeForm: "Scaffolding pyproject and data files" },
+  { content: "Write 6 Python modules under src/text_adventure_rpg/",
+    status: "pending",
+    activeForm: "Writing engine and persistence modules" },
+  { content: "Add tests/ + .github/workflows/ci.yml + .claude/settings.json",
+    status: "pending",
+    activeForm: "Writing tests and CI config" },
+  { content: "Verify: pip install -e . && pytest && text-rpg smoke",
+    status: "pending",
+    activeForm: "Verifying installation and runtime" }
+]

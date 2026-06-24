@@ -5,12 +5,11 @@
       "Write",
       "Glob",
       "Grep",
-      "Bash:npm *",
-      "Bash:npx *",
-      "Bash:node *",
-      "Bash:npx tsc",
-      "Bash:npx jest",
-      "Bash:node tests/*.js"
+      "Bash:pip install -e .",
+      "Bash:pip install -e .[dev]",
+      "Bash:pytest *",
+      "Bash:python -m text_adventure_rpg",
+      "Bash:text-rpg"
     ],
     "deny": [
       "Bash:rm -rf",
@@ -59,10 +58,10 @@
       ".",
       "./src",
       "./tests",
-      "./data",
-      "./data/scenes",
-      "./data/items",
-      "./data/enemies"
+      "./src/text_adventure_rpg/data",
+      "./src/text_adventure_rpg/data/scenes",
+      "./src/text_adventure_rpg/data/items",
+      "./src/text_adventure_rpg/data/npcs"
     ],
     "denied_paths": [
       "~",

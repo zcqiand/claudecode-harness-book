@@ -5,11 +5,10 @@
       "Write",
       "Glob",
       "Grep",
-      "Bash:npm *",
-      "Bash:npx *",
-      "Bash:node *",
-      "Bash:tsc",
-      "Bash:jest"
+      "Bash:pip install -e .",
+      "Bash:pytest *",
+      "Bash:python -m text_adventure_rpg",
+      "Bash:text-rpg"
     ],
     "deny": [
       "Bash:rm -rf",

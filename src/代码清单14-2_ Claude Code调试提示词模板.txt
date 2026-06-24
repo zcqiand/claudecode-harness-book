@@ -4,24 +4,24 @@
 
 ## 环境信息
 - 数据库：PostgreSQL 14.5
-- ORM：SQLAlchemy 2.0.23
-- 应用框架：Flask 3.0.1
-- Python：3.11.7
+- ORM：Spring Data JPA + Hibernate 6.x
+- 应用框架：Spring Boot 3.3.5
+- 数据库迁移：Flyway 10.x
 
 ## 错误信息
 [ERROR] 2024-01-15T10:23:45.123Z - expense_system - 状态转换失败
   期望: draft -> submitted
   实际: draft（无变化）
-  当前状态机: draft|submitted|approved|rejected
+  当前状态机: draft|submitted|approved|rejected|paid
 
 ## 已尝试的排查
 1. 检查数据库中该报销单状态：确认为 draft
 2. 检查提交时间戳 submitted_at：为 null（从未被设置）
-3. 检查调用链路：submit_expense_report 函数被调用了
+3. 检查调用链路：`ExpenseService.submit()` 被调用了
 4. 检查权限：操作用户有提交权限
 
 ## 最小可复现代码
-def submit_expense_report(report_id):
-    report = db.session.get(ExpenseReport, report_id)
-    report.status = "submitted"  # 状态直接赋值
-    db.session.commit()  # 提交后检查状态仍为 draft
+// 错误写法：绕过状态机直接赋值，跳过校验
+ExpenseReport report = expenseRepo.findById(id).orElseThrow();
+report.setStatus(ExpenseStatus.SUBMITTED);   // 直接赋值，未走状态机
+expenseRepo.save(report);                     // 落库后状态机规则被绕过

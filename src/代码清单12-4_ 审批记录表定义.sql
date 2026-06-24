@@ -1,11 +1,17 @@
-CREATE TABLE approval_records (
-    id VARCHAR(36) PRIMARY KEY,           -- UUID主键
-    report_id VARCHAR(36) NOT NULL,      -- 所属报销单ID（外键指向expense_reports.id）
-    approver_id VARCHAR(36) NOT NULL,     -- 审批人ID（外键指向users.id）
-    action VARCHAR(20) NOT NULL,         -- 审批动作：approve/reject
-    comment VARCHAR(500),                -- 审批意见
-    node_order INT NOT NULL DEFAULT 1,  -- 审批节点顺序
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    FOREIGN KEY (report_id) REFERENCES expense_reports(id) ON DELETE CASCADE,
-    FOREIGN KEY (approver_id) REFERENCES users(id)
+-- 摘自 code/expense-reimbursement/backend/src/main/resources/db/migration/V2__add_approval_record.sql
+CREATE TABLE approval_record (
+    id              BIGSERIAL PRIMARY KEY,
+    expense_id      BIGINT NOT NULL REFERENCES expense_report(id),
+    approver_id     BIGINT NOT NULL,
+    level           VARCHAR(30) NOT NULL
+                    CHECK (level IN ('MANAGER', 'FINANCE_DIRECTOR')),
+    decision        VARCHAR(20) NOT NULL
+                    CHECK (decision IN ('APPROVED', 'REJECTED')),
+    reason          VARCHAR(500),
+    created_at      TIMESTAMPTZ NOT NULL,
+    CONSTRAINT chk_reject_must_have_reason
+        CHECK (decision <> 'REJECTED' OR reason IS NOT NULL)
 );
+
+CREATE INDEX idx_approval_record_expense
+    ON approval_record (expense_id, created_at);

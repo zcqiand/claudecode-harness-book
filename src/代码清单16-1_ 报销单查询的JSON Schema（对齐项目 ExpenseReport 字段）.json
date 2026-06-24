@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "expense_report": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "integer" },
+        "applicantId": { "type": "integer" },
+        "amount": { "type": "number", "minimum": 0 },
+        "reason": { "type": ["string", "null"] },
+        "status": {
+          "type": "string",
+          "enum": ["DRAFT", "SUBMITTED", "APPROVED", "REJECTED", "PAID"]
+        },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "applicantId", "amount", "status"]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["found", "not_found", "error"]
+    },
+    "message": { "type": "string" }
+  },
+  "required": ["expense_report", "status"]
+}

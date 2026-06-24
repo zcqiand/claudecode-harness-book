@@ -1,7 +1,0 @@
-# GitHub Actions中的Claude Code Headless调用
-- name: Run Claude Code Headless
-  env:
-    ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-  run: |
-    claude --print --output-dir ./claude-output \
-      "审查 src/utils/calculator.py 的代码质量，重点检查边界条件和错误处理"

@@ -1,7 +1,0 @@
-{
-  "tool_constraints": {
-    "allowed_tools": ["Read", "Bash", "WebFetch"],
-    "denied_tools": ["Write", "Rm", "Edit"],
-    "reasoning": "只允许读取和执行命令，禁止修改文件"
-  }
-}

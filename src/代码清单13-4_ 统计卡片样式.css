@@ -1,31 +1,3 @@
-.statistics-cards {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: var(--spacing-lg);
-    margin-bottom: var(--spacing-lg);
-}
-
-.stat-card {
-    background: #fff;
-    padding: var(--spacing-lg);
-    border-radius: 4px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-    cursor: pointer;
-    transition: all 0.3s;
-}
-
-.stat-card:hover {
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-    transform: translateY(-2px);
-}
-
-.stat-value {
-    font-size: 32px;
-    font-weight: bold;
-    margin-bottom: var(--spacing-sm);
-}
-
-.stat-label {
-    font-size: 14px;
-    color: #666;
-}
+/* 第 13 章扩展工作台时会加统计卡片样式。
+   骨架阶段保持最小，组件级样式推荐 CSS Modules：
+   .card { ... } 放在 Dashboard.module.css 里，组件里 import styles from './Dashboard.module.css' */

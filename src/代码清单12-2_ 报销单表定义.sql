@@ -1,12 +1,16 @@
-CREATE TABLE expense_reports (
-    id VARCHAR(36) PRIMARY KEY,           -- UUID主键
-    report_number VARCHAR(50) NOT NULL UNIQUE,  -- 报销单编号，如 EXP-2024-001
-    submitter_id VARCHAR(36) NOT NULL,     -- 提交人ID（外键指向users.id）
-    title VARCHAR(200) NOT NULL,           -- 报销标题
-    total_amount DECIMAL(12, 2) NOT NULL DEFAULT 0,  -- 总金额
-    status VARCHAR(20) NOT NULL DEFAULT 'draft',  -- 状态：draft/submitted/approved/rejected
-    submitted_at TIMESTAMP,                -- 提交时间
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    FOREIGN KEY (submitter_id) REFERENCES users(id)
+-- 摘自 code/expense-reimbursement/backend/src/main/resources/db/migration/V1__init_expense_report.sql
+CREATE TABLE expense_report (
+    id            BIGSERIAL PRIMARY KEY,
+    applicant_id  BIGINT NOT NULL,
+    amount        NUMERIC(12, 2) NOT NULL CHECK (amount >= 0),
+    reason        VARCHAR(500),
+    status        VARCHAR(20) NOT NULL DEFAULT 'DRAFT'
+                  CHECK (status IN ('DRAFT', 'SUBMITTED', 'APPROVED', 'REJECTED', 'PAID')),
+    created_at    TIMESTAMPTZ NOT NULL,
+    updated_at    TIMESTAMPTZ NOT NULL
 );
+
+CREATE INDEX idx_expense_report_applicant_status
+    ON expense_report (applicant_id, status);
+CREATE INDEX idx_expense_report_status
+    ON expense_report (status);

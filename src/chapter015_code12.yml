@@ -1,4 +1,0 @@
-permissions:
-  contents: read      # 只需要读取代码仓库
-  pull-requests: write  # 需要写入PR评论
-  deployments: write   # 需要部署权限

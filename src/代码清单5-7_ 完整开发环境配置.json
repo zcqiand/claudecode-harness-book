@@ -4,11 +4,12 @@
       "Read",
       "Write",
       "Rm",
-      "Bash:npm *",
-      "Bash:npx *",
+      "Bash:pip install *",
+      "Bash:pip install -e .",
+      "Bash:pytest *",
       "Bash:git *",
-      "Bash:node *",
-      "Bash:python *"
+      "Bash:python *",
+      "Bash:python -m *"
     ],
     "deny": [
       "Bash:rm -rf /",

@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./**)",
+      "Write(backend/src/**)",
+      "Write(frontend/src/**)",
+      "Edit(backend/src/**)",
+      "Edit(frontend/src/**)",
+      "Bash(mvn:*)",
+      "Bash(npm:*)",
+      "Bash(docker compose:*)",
+      "Bash(psql:*)",
+      "Bash(git status)",
+      "Bash(git diff)"
+    ],
+    "deny": [
+      "Bash(rm -rf:*)",
+      "Bash(docker compose down -v)",
+      "Bash(git push:*)",
+      "Read(.env)",
+      "Edit(backend/src/main/resources/db/migration/V[0-9]*__*.sql)"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./**)",
+      "Write(src/**)",
+      "Write(tests/**)",
+      "Write(data/**)",
+      "Edit(src/**)",
+      "Edit(tests/**)",
+      "Bash(pytest:*)",
+      "Bash(pip install:*)"
+    ],
+    "deny": [
+      "Bash(rm -rf:*)",
+      "Bash(git push:*)",
+      "Bash(pip uninstall:*)",
+      "Read(~/.text-adventure-rpg/**)"
+    ]
+  }
+}

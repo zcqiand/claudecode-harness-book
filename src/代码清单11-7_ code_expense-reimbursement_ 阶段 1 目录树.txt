@@ -1,0 +1,27 @@
+expense-reimbursement/
+├── .env.example                    # 环境变量模板（PostgreSQL 凭证）
+├── .gitignore
+├── CLAUDE.md                       # 项目级上下文（11.6 节展开讲）
+├── README.md                       # 章节映射 + 快速开始
+├── LICENSE
+├── docker-compose.yml              # db + backend 两服务编排
+└── backend/
+    ├── Dockerfile                  # 多阶段构建（maven → JRE alpine）
+    ├── pom.xml                     # Spring Boot 3.3.5 + Java 21 + 6 个 starter
+    └── src/
+        ├── main/
+        │   ├── java/com/zcqiand/expense/
+        │   │   ├── ExpenseApplication.java       # @SpringBootApplication 入口
+        │   │   ├── controller/                    # REST API（第 12 章详写）
+        │   │   │   └── ExpenseReportController.java
+        │   │   ├── entity/                        # JPA 实体
+        │   │   │   ├── ExpenseReport.java
+        │   │   │   └── ExpenseStatus.java         # 5 态状态机枚举
+        │   │   └── repository/                    # Spring Data JPA
+        │   │       └── ExpenseReportRepository.java
+        │   └── resources/
+        │       ├── application.yml                # 数据源/JPA/Flyway/actuator 配置
+        │       └── db/migration/                  # Flyway 迁移
+        │           └── V1__init_expense_report.sql
+        └── test/java/com/zcqiand/expense/
+            └── ExpenseApplicationTests.java       # H2 冒烟测试

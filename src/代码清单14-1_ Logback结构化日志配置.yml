@@ -1,0 +1,13 @@
+# 摘自 code/expense-reimbursement/backend/src/main/resources/application.yml
+# Spring Boot 用 Logback，不需要写代码——application.yml 配置即可
+logging:
+  level:
+    root: INFO
+    com.zcqiand.expense: DEBUG           # 业务包 DEBUG 看状态机迁移
+    org.hibernate.SQL: WARN              # 屏蔽 SQL 噪音，需要时改 DEBUG
+    org.springframework.web: INFO
+
+# 结构化日志（JSON 格式给 ELK/Loki 用）加 logback-spring.xml：
+# <encoder class="net.logstash.logback.encoder.LogstashEncoder">
+#     <includeMdcKeyName>requestId</includeMdcKeyName>
+# </encoder>

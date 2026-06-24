@@ -1,0 +1,7 @@
+{
+  "tool_constraints": {
+    "allowed_tools": ["Read", "Grep", "Glob", "WebFetch"],
+    "denied_tools": ["Write", "Edit", "Bash"],
+    "reasoning": "查询模式：只允许读取，不允许修改"
+  }
+}
