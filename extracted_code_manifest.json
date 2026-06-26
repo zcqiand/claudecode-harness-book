@@ -1,0 +1,1354 @@
+[
+  {
+    "title": "代码清单1-1: CLAUDE.md示例",
+    "lang": "markdown",
+    "chapter_file": "chapter-001.md",
+    "line": 214,
+    "extracted_file": "src\\代码清单1-1_ CLAUDE.md示例.md",
+    "source": null
+  },
+  {
+    "title": "代码清单1-2: 场景定义结构（forest.json 切片）",
+    "lang": "json",
+    "chapter_file": "chapter-001.md",
+    "line": 315,
+    "extracted_file": "src\\代码清单1-2_ 场景定义结构（forest.json 切片）.json",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/data/scenes/forest.json"
+  },
+  {
+    "title": "代码清单1-3: 原生安装Claude Code",
+    "lang": "bash",
+    "chapter_file": "chapter-001.md",
+    "line": 358,
+    "extracted_file": "src\\代码清单1-3_ 原生安装Claude Code.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单1-4: 通过npm安装Claude Code（备选）",
+    "lang": "bash",
+    "chapter_file": "chapter-001.md",
+    "line": 374,
+    "extracted_file": "src\\代码清单1-4_ 通过npm安装Claude Code（备选）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单1-5: 验证Claude Code安装",
+    "lang": "bash",
+    "chapter_file": "chapter-001.md",
+    "line": 382,
+    "extracted_file": "src\\代码清单1-5_ 验证Claude Code安装.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单1-6: 登录Claude Code",
+    "lang": "bash",
+    "chapter_file": "chapter-001.md",
+    "line": 392,
+    "extracted_file": "src\\代码清单1-6_ 登录Claude Code.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单1-7: 创建项目目录",
+    "lang": "bash",
+    "chapter_file": "chapter-001.md",
+    "line": 405,
+    "extracted_file": "src\\代码清单1-7_ 创建项目目录.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单1-8: 初始CLAUDE.md",
+    "lang": "markdown",
+    "chapter_file": "chapter-001.md",
+    "line": 423,
+    "extracted_file": "src\\代码清单1-8_ 初始CLAUDE.md.md",
+    "source": null
+  },
+  {
+    "title": "代码清单1-9: 验证环境",
+    "lang": "bash",
+    "chapter_file": "chapter-001.md",
+    "line": 455,
+    "extracted_file": "src\\代码清单1-9_ 验证环境.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单1-10: settings.json权限配置",
+    "lang": "json",
+    "chapter_file": "chapter-001.md",
+    "line": 471,
+    "extracted_file": "src\\代码清单1-10_ settings.json权限配置.json",
+    "source": null
+  },
+  {
+    "title": "代码清单1-11: 切换Node.js版本",
+    "lang": "bash",
+    "chapter_file": "chapter-001.md",
+    "line": 489,
+    "extracted_file": "src\\代码清单1-11_ 切换Node.js版本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单1-12: 智谱 GLM 接入 Claude Code 的 settings.json 配置",
+    "lang": "json",
+    "chapter_file": "chapter-001.md",
+    "line": 504,
+    "extracted_file": "src\\代码清单1-12_ 智谱 GLM 接入 Claude Code 的 settings.json 配置.json",
+    "source": null
+  },
+  {
+    "title": "代码清单2-3: 裸API调用示例（无Harness包装）",
+    "lang": "python",
+    "chapter_file": "chapter-002.md",
+    "line": 58,
+    "extracted_file": "src\\代码清单2-3_ 裸API调用示例（无Harness包装）.py",
+    "source": null
+  },
+  {
+    "title": "代码清单2-4: 完整Harness调用示例（含上下文治理与错误恢复）",
+    "lang": "python",
+    "chapter_file": "chapter-002.md",
+    "line": 160,
+    "extracted_file": "src\\代码清单2-4_ 完整Harness调用示例（含上下文治理与错误恢复）.py",
+    "source": null
+  },
+  {
+    "title": "代码清单2-5: Harness执行日志样例",
+    "lang": "text",
+    "chapter_file": "chapter-002.md",
+    "line": 296,
+    "extracted_file": "src\\代码清单2-5_ Harness执行日志样例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单3-1: 意图理解示例",
+    "lang": "python",
+    "chapter_file": "chapter-003.md",
+    "line": 69,
+    "extracted_file": "src\\代码清单3-1_ 意图理解示例.py",
+    "source": null
+  },
+  {
+    "title": "代码清单3-2: 计划制定示例",
+    "lang": "python",
+    "chapter_file": "chapter-003.md",
+    "line": 144,
+    "extracted_file": "src\\代码清单3-2_ 计划制定示例.py",
+    "source": null
+  },
+  {
+    "title": "代码清单3-3: 执行环节的简化模拟",
+    "lang": "python",
+    "chapter_file": "chapter-003.md",
+    "line": 233,
+    "extracted_file": "src\\代码清单3-3_ 执行环节的简化模拟.py",
+    "source": null
+  },
+  {
+    "title": "代码清单3-4: 反馈验证环节示例",
+    "lang": "python",
+    "chapter_file": "chapter-003.md",
+    "line": 355,
+    "extracted_file": "src\\代码清单3-4_ 反馈验证环节示例.py",
+    "source": null
+  },
+  {
+    "title": "代码清单4-1: CLAUDE.md完整模板",
+    "lang": "markdown",
+    "chapter_file": "chapter-004.md",
+    "line": 115,
+    "extracted_file": "src\\代码清单4-1_ CLAUDE.md完整模板.md",
+    "source": null
+  },
+  {
+    "title": "代码清单4-2: 项目背景模块示例",
+    "lang": "markdown",
+    "chapter_file": "chapter-004.md",
+    "line": 194,
+    "extracted_file": "src\\代码清单4-2_ 项目背景模块示例.md",
+    "source": null
+  },
+  {
+    "title": "代码清单4-3: 项目结构模块示例",
+    "lang": "markdown",
+    "chapter_file": "chapter-004.md",
+    "line": 219,
+    "extracted_file": "src\\代码清单4-3_ 项目结构模块示例.md",
+    "source": null
+  },
+  {
+    "title": "代码清单4-4: 任务执行规范模块示例",
+    "lang": "markdown",
+    "chapter_file": "chapter-004.md",
+    "line": 257,
+    "extracted_file": "src\\代码清单4-4_ 任务执行规范模块示例.md",
+    "source": null
+  },
+  {
+    "title": "代码清单4-5: 当前任务状态模块示例",
+    "lang": "markdown",
+    "chapter_file": "chapter-004.md",
+    "line": 282,
+    "extracted_file": "src\\代码清单4-5_ 当前任务状态模块示例.md",
+    "source": null
+  },
+  {
+    "title": "代码清单4-8: 反例——信息过载的CLAUDE.md",
+    "lang": "markdown",
+    "chapter_file": "chapter-004.md",
+    "line": 296,
+    "extracted_file": "src\\代码清单4-8_ 反例——信息过载的CLAUDE.md.md",
+    "source": null
+  },
+  {
+    "title": "代码清单4-9: 反例——只写技术栈不写规范的CLAUDE.md",
+    "lang": "markdown",
+    "chapter_file": "chapter-004.md",
+    "line": 306,
+    "extracted_file": "src\\代码清单4-9_ 反例——只写技术栈不写规范的CLAUDE.md.md",
+    "source": null
+  },
+  {
+    "title": "代码清单4-10: 反例——从不更新的CLAUDE.md",
+    "lang": "markdown",
+    "chapter_file": "chapter-004.md",
+    "line": 320,
+    "extracted_file": "src\\代码清单4-10_ 反例——从不更新的CLAUDE.md.md",
+    "source": null
+  },
+  {
+    "title": "代码清单4-11: 反例——写成README的CLAUDE.md",
+    "lang": "markdown",
+    "chapter_file": "chapter-004.md",
+    "line": 330,
+    "extracted_file": "src\\代码清单4-11_ 反例——写成README的CLAUDE.md.md",
+    "source": null
+  },
+  {
+    "title": "代码清单4-6: RPG 场景状态合并（engine.py 切片）",
+    "lang": "python",
+    "chapter_file": "chapter-004.md",
+    "line": 382,
+    "extracted_file": "src\\代码清单4-6_ RPG 场景状态合并（engine.py 切片）.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/engine.py"
+  },
+  {
+    "title": "代码清单4-7: RPG游戏的CLAUDE.md示例",
+    "lang": "markdown",
+    "chapter_file": "chapter-004.md",
+    "line": 429,
+    "extracted_file": "src\\代码清单4-7_ RPG游戏的CLAUDE.md示例.md",
+    "source": null
+  },
+  {
+    "title": "代码清单5-1: 安全与效率的平衡伪代码",
+    "lang": "python",
+    "chapter_file": "chapter-005.md",
+    "line": 59,
+    "extracted_file": "src\\代码清单5-1_ 安全与效率的平衡伪代码.py",
+    "source": null
+  },
+  {
+    "title": "代码清单5-2: settings.json权限配置结构",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 104,
+    "extracted_file": "src\\代码清单5-2_ settings.json权限配置结构.json",
+    "source": null
+  },
+  {
+    "title": "代码清单5-3: Allow机制配置示例",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 131,
+    "extracted_file": "src\\代码清单5-3_ Allow机制配置示例.json",
+    "source": null
+  },
+  {
+    "title": "代码清单5-4: Deny机制配置示例",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 148,
+    "extracted_file": "src\\代码清单5-4_ Deny机制配置示例.json",
+    "source": null
+  },
+  {
+    "title": "代码清单5-5: 只读配置",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 182,
+    "extracted_file": "src\\代码清单5-5_ 只读配置.json",
+    "source": null
+  },
+  {
+    "title": "代码清单5-6: 测试环境配置",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 203,
+    "extracted_file": "src\\代码清单5-6_ 测试环境配置.json",
+    "source": null
+  },
+  {
+    "title": "代码清单5-7: 完整开发环境配置",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 227,
+    "extracted_file": "src\\代码清单5-7_ 完整开发环境配置.json",
+    "source": null
+  },
+  {
+    "title": "代码清单5-8: 危险命令直接拒绝",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 304,
+    "extracted_file": "src\\代码清单5-8_ 危险命令直接拒绝.json",
+    "source": null
+  },
+  {
+    "title": "代码清单5-9: 需要确认的操作",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 322,
+    "extracted_file": "src\\代码清单5-9_ 需要确认的操作.json",
+    "source": null
+  },
+  {
+    "title": "代码清单5-10: 限制执行范围",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 340,
+    "extracted_file": "src\\代码清单5-10_ 限制执行范围.json",
+    "source": null
+  },
+  {
+    "title": "代码清单5-11: PostToolUse Hook配置示例",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 395,
+    "extracted_file": "src\\代码清单5-11_ PostToolUse Hook配置示例.json",
+    "source": null
+  },
+  {
+    "title": "代码清单5-12: 审计日志Hook脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-005.md",
+    "line": 425,
+    "extracted_file": "src\\代码清单5-12_ 审计日志Hook脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单5-13: 敏感文件监控Hook",
+    "lang": "bash",
+    "chapter_file": "chapter-005.md",
+    "line": 462,
+    "extracted_file": "src\\代码清单5-13_ 敏感文件监控Hook.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单5-14: RPG游戏权限配置",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 495,
+    "extracted_file": "src\\代码清单5-14_ RPG游戏权限配置.json",
+    "source": "code/text-adventure-rpg/.claude/settings.json"
+  },
+  {
+    "title": "代码清单5-15: RPG游戏的Hooks配置",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 528,
+    "extracted_file": "src\\代码清单5-15_ RPG游戏的Hooks配置.json",
+    "source": "code/text-adventure-rpg/.claude/settings.json"
+  },
+  {
+    "title": "代码清单5-16: RPG游戏完整安全配置",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 575,
+    "extracted_file": "src\\代码清单5-16_ RPG游戏完整安全配置.json",
+    "source": "code/text-adventure-rpg/.claude/settings.json"
+  },
+  {
+    "title": "代码清单5-19: git强制推送防护",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 740,
+    "extracted_file": "src\\代码清单5-19_ git强制推送防护.json",
+    "source": null
+  },
+  {
+    "title": "代码清单5-20: 数据目录删除确认",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 759,
+    "extracted_file": "src\\代码清单5-20_ 数据目录删除确认.json",
+    "source": null
+  },
+  {
+    "title": "代码清单5-21: 文件读取日志",
+    "lang": "json",
+    "chapter_file": "chapter-005.md",
+    "line": 785,
+    "extracted_file": "src\\代码清单5-21_ 文件读取日志.json",
+    "source": null
+  },
+  {
+    "title": "代码清单7-1: TodoWrite 真实输出形态",
+    "lang": "text",
+    "chapter_file": "chapter-007.md",
+    "line": 52,
+    "extracted_file": "src\\代码清单7-1_ TodoWrite 真实输出形态.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-2: Skills 的目录结构",
+    "lang": "text",
+    "chapter_file": "chapter-007.md",
+    "line": 136,
+    "extracted_file": "src\\代码清单7-2_ Skills 的目录结构.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-3: SKILL.md 分解模板骨架",
+    "lang": "markdown",
+    "chapter_file": "chapter-007.md",
+    "line": 175,
+    "extracted_file": "src\\代码清单7-3_ SKILL.md 分解模板骨架.md",
+    "source": null
+  },
+  {
+    "title": "代码清单7-4: 任务分解在 Harness 中的位置",
+    "lang": "text",
+    "chapter_file": "chapter-007.md",
+    "line": 270,
+    "extracted_file": "src\\代码清单7-4_ 任务分解在 Harness 中的位置.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-5: 搭 text-adventure-rpg 时 TodoWrite 的真实形态",
+    "lang": "text",
+    "chapter_file": "chapter-007.md",
+    "line": 294,
+    "extracted_file": "src\\代码清单7-5_ 搭 text-adventure-rpg 时 TodoWrite 的真实形态.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-1: 修改前的 forest.json",
+    "lang": "json",
+    "chapter_file": "chapter-008.md",
+    "line": 114,
+    "extracted_file": "src\\代码清单8-1_ 修改前的 forest.json.json",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/data/scenes/forest.json"
+  },
+  {
+    "title": "代码清单8-2: 已存在的 sword.json（参考格式）",
+    "lang": "json",
+    "chapter_file": "chapter-008.md",
+    "line": 131,
+    "extracted_file": "src\\代码清单8-2_ 已存在的 sword.json（参考格式）.json",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/data/items/sword.json"
+  },
+  {
+    "title": "代码清单8-3: 已存在的 goblin.json（参考格式）",
+    "lang": "json",
+    "chapter_file": "chapter-008.md",
+    "line": 145,
+    "extracted_file": "src\\代码清单8-3_ 已存在的 goblin.json（参考格式）.json",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/data/npcs/goblin.json"
+  },
+  {
+    "title": "代码清单8-16: villager.json（NPC定义，按goblin.json同构）",
+    "lang": "json",
+    "chapter_file": "chapter-008.md",
+    "line": 188,
+    "extracted_file": "src\\代码清单8-16_ villager.json（NPC定义，按goblin.json同构）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单8-17: welcome_letter.json（道具定义，按sword.json同构）",
+    "lang": "json",
+    "chapter_file": "chapter-008.md",
+    "line": 202,
+    "extracted_file": "src\\代码清单8-17_ welcome_letter.json（道具定义，按sword.json同构）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单8-5: 多文件修改任务描述模板",
+    "lang": "markdown",
+    "chapter_file": "chapter-008.md",
+    "line": 224,
+    "extracted_file": "src\\代码清单8-5_ 多文件修改任务描述模板.md",
+    "source": null
+  },
+  {
+    "title": "代码清单8-6: 修改后的 forest.json",
+    "lang": "json",
+    "chapter_file": "chapter-008.md",
+    "line": 265,
+    "extracted_file": "src\\代码清单8-6_ 修改后的 forest.json.json",
+    "source": null
+  },
+  {
+    "title": "代码清单8-7: 新建的 villager.json",
+    "lang": "json",
+    "chapter_file": "chapter-008.md",
+    "line": 282,
+    "extracted_file": "src\\代码清单8-7_ 新建的 villager.json.json",
+    "source": null
+  },
+  {
+    "title": "代码清单8-8: 新建的 welcome_letter.json",
+    "lang": "json",
+    "chapter_file": "chapter-008.md",
+    "line": 296,
+    "extracted_file": "src\\代码清单8-8_ 新建的 welcome_letter.json.json",
+    "source": null
+  },
+  {
+    "title": "代码清单8-9: 一致性检查任务描述",
+    "lang": "markdown",
+    "chapter_file": "chapter-008.md",
+    "line": 344,
+    "extracted_file": "src\\代码清单8-9_ 一致性检查任务描述.md",
+    "source": null
+  },
+  {
+    "title": "代码清单8-10: validators.py 维度1实现（切片）",
+    "lang": "python",
+    "chapter_file": "chapter-008.md",
+    "line": 360,
+    "extracted_file": "src\\代码清单8-10_ validators.py 维度1实现（切片）.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/validators.py"
+  },
+  {
+    "title": "代码清单8-11: __main__.py 启动自检集成（切片）",
+    "lang": "python",
+    "chapter_file": "chapter-008.md",
+    "line": 422,
+    "extracted_file": "src\\代码清单8-11_ __main__.py 启动自检集成（切片）.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/__main__.py"
+  },
+  {
+    "title": "代码清单8-11: settings.json权限配置示例",
+    "lang": "json",
+    "chapter_file": "chapter-008.md",
+    "line": 470,
+    "extracted_file": "src\\代码清单8-11_ settings.json权限配置示例.json",
+    "source": null
+  },
+  {
+    "title": "代码清单8-12: 路径白名单配置（项目真实 settings.json 切片）",
+    "lang": "json",
+    "chapter_file": "chapter-008.md",
+    "line": 492,
+    "extracted_file": "src\\代码清单8-12_ 路径白名单配置（项目真实 settings.json 切片）.json",
+    "source": "code/text-adventure-rpg/.claude/settings.json"
+  },
+  {
+    "title": "代码清单8-13: 敏感文件修改确认模板",
+    "lang": "markdown",
+    "chapter_file": "chapter-008.md",
+    "line": 521,
+    "extracted_file": "src\\代码清单8-13_ 敏感文件修改确认模板.md",
+    "source": null
+  },
+  {
+    "title": "代码清单8-14: CLAUDE.md 敏感文件保护配置",
+    "lang": "markdown",
+    "chapter_file": "chapter-008.md",
+    "line": 545,
+    "extracted_file": "src\\代码清单8-14_ CLAUDE.md 敏感文件保护配置.md",
+    "source": null
+  },
+  {
+    "title": "代码清单8-15: persistence.py 原子写入（切片）",
+    "lang": "python",
+    "chapter_file": "chapter-008.md",
+    "line": 563,
+    "extracted_file": "src\\代码清单8-15_ persistence.py 原子写入（切片）.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/persistence.py"
+  },
+  {
+    "title": "代码清单9-1: Agent SDK file-checkpointing 最小模板",
+    "lang": "python",
+    "chapter_file": "chapter-009.md",
+    "line": 78,
+    "extracted_file": "src\\代码清单9-1_ Agent SDK file-checkpointing 最小模板.py",
+    "source": null
+  },
+  {
+    "title": "代码清单9-2: CLI 编程式 rewind",
+    "lang": "bash",
+    "chapter_file": "chapter-009.md",
+    "line": 122,
+    "extracted_file": "src\\代码清单9-2_ CLI 编程式 rewind.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单9-3: 何时用 checkpoint、何时必须用 git",
+    "lang": "text",
+    "chapter_file": "chapter-009.md",
+    "line": 177,
+    "extracted_file": "src\\代码清单9-3_ 何时用 checkpoint、何时必须用 git.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-4: 在 RPG 批量重构里嵌入 file-checkpointing（原理沙盘）",
+    "lang": "python",
+    "chapter_file": "chapter-009.md",
+    "line": 214,
+    "extracted_file": "src\\代码清单9-4_ 在 RPG 批量重构里嵌入 file-checkpointing（原理沙盘）.py",
+    "source": null
+  },
+  {
+    "title": "代码清单10-1: CLAUDE.md 的 @import 写法",
+    "lang": "markdown",
+    "chapter_file": "chapter-010.md",
+    "line": 109,
+    "extracted_file": "src\\代码清单10-1_ CLAUDE.md 的 @import 写法.md",
+    "source": null
+  },
+  {
+    "title": "代码清单11-1: 财务报销系统需求分析Prompt",
+    "lang": "markdown",
+    "chapter_file": "chapter-011.md",
+    "line": 92,
+    "extracted_file": "src\\代码清单11-1_ 财务报销系统需求分析Prompt.md",
+    "source": null
+  },
+  {
+    "title": "代码清单11-2: 数据库选型分析Prompt",
+    "lang": "markdown",
+    "chapter_file": "chapter-011.md",
+    "line": 269,
+    "extracted_file": "src\\代码清单11-2_ 数据库选型分析Prompt.md",
+    "source": null
+  },
+  {
+    "title": "代码清单11-3: 财务报销系统API设计",
+    "lang": "markdown",
+    "chapter_file": "chapter-011.md",
+    "line": 295,
+    "extracted_file": "src\\代码清单11-3_ 财务报销系统API设计.md",
+    "source": null
+  },
+  {
+    "title": "代码清单11-4: 单体架构部署配置（项目实际 docker-compose.yml 切片）",
+    "lang": "yaml",
+    "chapter_file": "chapter-011.md",
+    "line": 376,
+    "extracted_file": "src\\代码清单11-4_ 单体架构部署配置（项目实际 docker-compose.yml 切片）.yml",
+    "source": "code/expense-reimbursement/docker-compose.yml"
+  },
+  {
+    "title": "代码清单11-5: 财务报销系统 .claude/settings.json 权限配置",
+    "lang": "json",
+    "chapter_file": "chapter-011.md",
+    "line": 530,
+    "extracted_file": "src\\代码清单11-5_ 财务报销系统 .claude_settings.json 权限配置.json",
+    "source": null
+  },
+  {
+    "title": "代码清单11-6: 模块级上下文分离配置",
+    "lang": "markdown",
+    "chapter_file": "chapter-011.md",
+    "line": 567,
+    "extracted_file": "src\\代码清单11-6_ 模块级上下文分离配置.md",
+    "source": null
+  },
+  {
+    "title": "代码清单11-7: code/expense-reimbursement/ 阶段 1 目录树",
+    "lang": "text",
+    "chapter_file": "chapter-011.md",
+    "line": 600,
+    "extracted_file": "src\\代码清单11-7_ code_expense-reimbursement_ 阶段 1 目录树.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-1: 用户表定义",
+    "lang": "sql",
+    "chapter_file": "chapter-012.md",
+    "line": 44,
+    "extracted_file": "src\\代码清单12-1_ 用户表定义.sql",
+    "source": "code/expense-reimbursement/backend/src/main/resources/db/migration/V1__init_expense_report.sql"
+  },
+  {
+    "title": "代码清单12-2: 报销单表定义",
+    "lang": "sql",
+    "chapter_file": "chapter-012.md",
+    "line": 64,
+    "extracted_file": "src\\代码清单12-2_ 报销单表定义.sql",
+    "source": "code/expense-reimbursement/backend/src/main/resources/db/migration/V1__init_expense_report.sql"
+  },
+  {
+    "title": "代码清单12-3: 报销明细表定义",
+    "lang": "sql",
+    "chapter_file": "chapter-012.md",
+    "line": 87,
+    "extracted_file": "src\\代码清单12-3_ 报销明细表定义.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单12-4: 审批记录表定义",
+    "lang": "sql",
+    "chapter_file": "chapter-012.md",
+    "line": 107,
+    "extracted_file": "src\\代码清单12-4_ 审批记录表定义.sql",
+    "source": "code/expense-reimbursement/backend/src/main/resources/db/migration/V2__add_approval_record.sql"
+  },
+  {
+    "title": "代码清单12-23: 原生SQL插入报销单（ORM出现前的写法）",
+    "lang": "sql",
+    "chapter_file": "chapter-012.md",
+    "line": 171,
+    "extracted_file": "src\\代码清单12-23_ 原生SQL插入报销单（ORM出现前的写法）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单12-5: SQLAlchemy ORM模型定义",
+    "lang": "java",
+    "chapter_file": "chapter-012.md",
+    "line": 179,
+    "extracted_file": "src\\代码清单12-5_ SQLAlchemy ORM模型定义.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/entity/ExpenseReport.java"
+  },
+  {
+    "title": "代码清单12-6: Flask-Migrate初始化与迁移",
+    "lang": "bash",
+    "chapter_file": "chapter-012.md",
+    "line": 239,
+    "extracted_file": "src\\代码清单12-6_ Flask-Migrate初始化与迁移.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单12-7: 错误响应格式",
+    "lang": "json",
+    "chapter_file": "chapter-012.md",
+    "line": 325,
+    "extracted_file": "src\\代码清单12-7_ 错误响应格式.json",
+    "source": null
+  },
+  {
+    "title": "代码清单12-8: 创建报销单请求",
+    "lang": "json",
+    "chapter_file": "chapter-012.md",
+    "line": 341,
+    "extracted_file": "src\\代码清单12-8_ 创建报销单请求.json",
+    "source": null
+  },
+  {
+    "title": "代码清单12-9: 创建报销单响应",
+    "lang": "json",
+    "chapter_file": "chapter-012.md",
+    "line": 363,
+    "extracted_file": "src\\代码清单12-9_ 创建报销单响应.json",
+    "source": null
+  },
+  {
+    "title": "代码清单12-10: 查询报销单响应",
+    "lang": "json",
+    "chapter_file": "chapter-012.md",
+    "line": 392,
+    "extracted_file": "src\\代码清单12-10_ 查询报销单响应.json",
+    "source": null
+  },
+  {
+    "title": "代码清单12-11: 提交报销单响应",
+    "lang": "json",
+    "chapter_file": "chapter-012.md",
+    "line": 435,
+    "extracted_file": "src\\代码清单12-11_ 提交报销单响应.json",
+    "source": null
+  },
+  {
+    "title": "代码清单12-12: 审批报销单请求",
+    "lang": "json",
+    "chapter_file": "chapter-012.md",
+    "line": 446,
+    "extracted_file": "src\\代码清单12-12_ 审批报销单请求.json",
+    "source": null
+  },
+  {
+    "title": "代码清单12-13: 审批报销单响应",
+    "lang": "json",
+    "chapter_file": "chapter-012.md",
+    "line": 453,
+    "extracted_file": "src\\代码清单12-13_ 审批报销单响应.json",
+    "source": null
+  },
+  {
+    "title": "代码清单12-14: 查询报销单列表响应",
+    "lang": "json",
+    "chapter_file": "chapter-012.md",
+    "line": 479,
+    "extracted_file": "src\\代码清单12-14_ 查询报销单列表响应.json",
+    "source": null
+  },
+  {
+    "title": "代码清单12-15: Flask应用初始化",
+    "lang": "yaml",
+    "chapter_file": "chapter-012.md",
+    "line": 521,
+    "extracted_file": "src\\代码清单12-15_ Flask应用初始化.yml",
+    "source": "code/expense-reimbursement/backend/src/main/resources/application.yml"
+  },
+  {
+    "title": "代码清单12-16: 创建报销单API",
+    "lang": "java",
+    "chapter_file": "chapter-012.md",
+    "line": 549,
+    "extracted_file": "src\\代码清单12-16_ 创建报销单API.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/controller/ExpenseReportController.java"
+  },
+  {
+    "title": "代码清单12-17: 提交报销单API",
+    "lang": "java",
+    "chapter_file": "chapter-012.md",
+    "line": 569,
+    "extracted_file": "src\\代码清单12-17_ 提交报销单API.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/controller/ExpenseReportController.java"
+  },
+  {
+    "title": "代码清单12-18: ORM模型的to_dict方法",
+    "lang": "java",
+    "chapter_file": "chapter-012.md",
+    "line": 592,
+    "extracted_file": "src\\代码清单12-18_ ORM模型的to_dict方法.java",
+    "source": null
+  },
+  {
+    "title": "代码清单12-19: 审批报销单API",
+    "lang": "java",
+    "chapter_file": "chapter-012.md",
+    "line": 630,
+    "extracted_file": "src\\代码清单12-19_ 审批报销单API.java",
+    "source": null
+  },
+  {
+    "title": "代码清单12-20: 查询报销单列表API",
+    "lang": "java",
+    "chapter_file": "chapter-012.md",
+    "line": 665,
+    "extracted_file": "src\\代码清单12-20_ 查询报销单列表API.java",
+    "source": null
+  },
+  {
+    "title": "代码清单12-21: 查询单个报销单API",
+    "lang": "java",
+    "chapter_file": "chapter-012.md",
+    "line": 681,
+    "extracted_file": "src\\代码清单12-21_ 查询单个报销单API.java",
+    "source": null
+  },
+  {
+    "title": "代码清单12-22: 错误码定义",
+    "lang": "java",
+    "chapter_file": "chapter-012.md",
+    "line": 758,
+    "extracted_file": "src\\代码清单12-22_ 错误码定义.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/exception/BusinessException.java"
+  },
+  {
+    "title": "代码清单13-1: 工作台页面基础结构",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 49,
+    "extracted_file": "src\\代码清单13-1_ 工作台页面基础结构.txt",
+    "source": "code/expense-reimbursement/frontend/src/pages/Dashboard.tsx"
+  },
+  {
+    "title": "代码清单13-2: 工作台样式定义",
+    "lang": "css",
+    "chapter_file": "chapter-013.md",
+    "line": 66,
+    "extracted_file": "src\\代码清单13-2_ 工作台样式定义.css",
+    "source": "code/expense-reimbursement/frontend/src/styles.css"
+  },
+  {
+    "title": "代码清单13-3: 统计卡片数据获取与渲染",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 118,
+    "extracted_file": "src\\代码清单13-3_ 统计卡片数据获取与渲染.txt",
+    "source": "code/expense-reimbursement/frontend/src/pages/Dashboard.tsx"
+  },
+  {
+    "title": "代码清单13-4: 统计卡片样式",
+    "lang": "css",
+    "chapter_file": "chapter-013.md",
+    "line": 139,
+    "extracted_file": "src\\代码清单13-4_ 统计卡片样式.css",
+    "source": null
+  },
+  {
+    "title": "代码清单13-5: 报销单列表数据获取与渲染",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 149,
+    "extracted_file": "src\\代码清单13-5_ 报销单列表数据获取与渲染.txt",
+    "source": "code/expense-reimbursement/frontend/src/pages/Dashboard.tsx"
+  },
+  {
+    "title": "代码清单13-6: 报销单列表样式",
+    "lang": "css",
+    "chapter_file": "chapter-013.md",
+    "line": 171,
+    "extracted_file": "src\\代码清单13-6_ 报销单列表样式.css",
+    "source": "code/expense-reimbursement/frontend/src/styles.css"
+  },
+  {
+    "title": "代码清单13-7: 表单状态管理",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 197,
+    "extracted_file": "src\\代码清单13-7_ 表单状态管理.txt",
+    "source": "code/expense-reimbursement/frontend/src/pages/SubmitForm.tsx"
+  },
+  {
+    "title": "代码清单13-8: 表单验证",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 216,
+    "extracted_file": "src\\代码清单13-8_ 表单验证.txt",
+    "source": "code/expense-reimbursement/frontend/src/pages/SubmitForm.tsx"
+  },
+  {
+    "title": "代码清单13-9: 表单提交",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 236,
+    "extracted_file": "src\\代码清单13-9_ 表单提交.txt",
+    "source": "code/expense-reimbursement/frontend/src/pages/SubmitForm.tsx"
+  },
+  {
+    "title": "代码清单13-10: 待审批列表获取与渲染",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 274,
+    "extracted_file": "src\\代码清单13-10_ 待审批列表获取与渲染.txt",
+    "source": "code/expense-reimbursement/frontend/src/pages/Approval.tsx"
+  },
+  {
+    "title": "代码清单13-11: 审批对话框",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 283,
+    "extracted_file": "src\\代码清单13-11_ 审批对话框.txt",
+    "source": "code/expense-reimbursement/frontend/src/pages/Approval.tsx"
+  },
+  {
+    "title": "代码清单13-12: 审批对话框样式",
+    "lang": "css",
+    "chapter_file": "chapter-013.md",
+    "line": 299,
+    "extracted_file": "src\\代码清单13-12_ 审批对话框样式.css",
+    "source": "code/expense-reimbursement/frontend/src/styles.css"
+  },
+  {
+    "title": "代码清单13-13: 组件模块化示例",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 361,
+    "extracted_file": "src\\代码清单13-13_ 组件模块化示例.txt",
+    "source": "code/expense-reimbursement/frontend/src/App.tsx"
+  },
+  {
+    "title": "代码清单14-1: Logback结构化日志配置",
+    "lang": "yaml",
+    "chapter_file": "chapter-014.md",
+    "line": 102,
+    "extracted_file": "src\\代码清单14-1_ Logback结构化日志配置.yml",
+    "source": "code/expense-reimbursement/backend/src/main/resources/application.yml"
+  },
+  {
+    "title": "代码清单14-2: Claude Code调试提示词模板",
+    "lang": "text",
+    "chapter_file": "chapter-014.md",
+    "line": 134,
+    "extracted_file": "src\\代码清单14-2_ Claude Code调试提示词模板.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-3: 错误信息提取脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 186,
+    "extracted_file": "src\\代码清单14-3_ 错误信息提取脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-4: 调试循环示例",
+    "lang": "java",
+    "chapter_file": "chapter-014.md",
+    "line": 244,
+    "extracted_file": "src\\代码清单14-4_ 调试循环示例.java",
+    "source": null
+  },
+  {
+    "title": "代码清单14-5: 报销单状态机异常排查",
+    "lang": "java",
+    "chapter_file": "chapter-014.md",
+    "line": 290,
+    "extracted_file": "src\\代码清单14-5_ 报销单状态机异常排查.java",
+    "source": "code/expense-reimbursement/backend/src/test/java/com/zcqiand/expense/service/ExpenseServiceTests.java"
+  },
+  {
+    "title": "代码清单14-6: 外键约束错误排查",
+    "lang": "java",
+    "chapter_file": "chapter-014.md",
+    "line": 309,
+    "extracted_file": "src\\代码清单14-6_ 外键约束错误排查.java",
+    "source": null
+  },
+  {
+    "title": "代码清单14-7: 金额精度问题排查（假设性教学：若有人误把 amount 改成 double）",
+    "lang": "java",
+    "chapter_file": "chapter-014.md",
+    "line": 330,
+    "extracted_file": "src\\代码清单14-7_ 金额精度问题排查（假设性教学：若有人误把 amount 改成 double）.java",
+    "source": null
+  },
+  {
+    "title": "代码清单15-1: 教学沙盘——单元测试",
+    "lang": "java",
+    "chapter_file": "chapter-015.md",
+    "line": 32,
+    "extracted_file": "src\\代码清单15-1_ 教学沙盘——单元测试.java",
+    "source": null
+  },
+  {
+    "title": "代码清单15-2: 教学沙盘——集成测试",
+    "lang": "java",
+    "chapter_file": "chapter-015.md",
+    "line": 53,
+    "extracted_file": "src\\代码清单15-2_ 教学沙盘——集成测试.java",
+    "source": null
+  },
+  {
+    "title": "代码清单15-3: 教学沙盘——E2E 测试",
+    "lang": "java",
+    "chapter_file": "chapter-015.md",
+    "line": 82,
+    "extracted_file": "src\\代码清单15-3_ 教学沙盘——E2E 测试.java",
+    "source": null
+  },
+  {
+    "title": "代码清单15-4: package.json 里挂一个 typo linter",
+    "lang": "json",
+    "chapter_file": "chapter-015.md",
+    "line": 136,
+    "extracted_file": "src\\代码清单15-4_ package.json 里挂一个 typo linter.json",
+    "source": null
+  },
+  {
+    "title": "代码清单15-5: 在 CI 里跑结构化安全审查",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 148,
+    "extracted_file": "src\\代码清单15-5_ 在 CI 里跑结构化安全审查.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-6: 让 Claude 自动写 commit message",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 159,
+    "extracted_file": "src\\代码清单15-6_ 让 Claude 自动写 commit message.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-7: 跨步骤复用 session",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 168,
+    "extracted_file": "src\\代码清单15-7_ 跨步骤复用 session.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-8: 最小化 @claude 响应工作流",
+    "lang": "yaml",
+    "chapter_file": "chapter-015.md",
+    "line": 181,
+    "extracted_file": "src\\代码清单15-8_ 最小化 @claude 响应工作流.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单15-9: 新 issue 自动 triage",
+    "lang": "yaml",
+    "chapter_file": "chapter-015.md",
+    "line": 278,
+    "extracted_file": "src\\代码清单15-9_ 新 issue 自动 triage.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单15-10: PR 打开/同步时自动审查",
+    "lang": "yaml",
+    "chapter_file": "chapter-015.md",
+    "line": 305,
+    "extracted_file": "src\\代码清单15-10_ PR 打开_同步时自动审查.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单15-11: 用 WIF 替代静态 API Key",
+    "lang": "yaml",
+    "chapter_file": "chapter-015.md",
+    "line": 341,
+    "extracted_file": "src\\代码清单15-11_ 用 WIF 替代静态 API Key.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单16-1: 报销单查询的JSON Schema（对齐项目 ExpenseReport 字段）",
+    "lang": "json",
+    "chapter_file": "chapter-016.md",
+    "line": 67,
+    "extracted_file": "src\\代码清单16-1_ 报销单查询的JSON Schema（对齐项目 ExpenseReport 字段）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单16-2: 在 system prompt 里内嵌 JSON Schema（节选自 ApprovalOpinionService）",
+    "lang": "java",
+    "chapter_file": "chapter-016.md",
+    "line": 104,
+    "extracted_file": "src\\代码清单16-2_ 在 system prompt 里内嵌 JSON Schema（节选自 ApprovalOpinionService）.java",
+    "source": null
+  },
+  {
+    "title": "代码清单16-3: 审批意见的前端类型定义（与后端 record 同形）",
+    "lang": "typescript",
+    "chapter_file": "chapter-016.md",
+    "line": 151,
+    "extracted_file": "src\\代码清单16-3_ 审批意见的前端类型定义（与后端 record 同形）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单16-4: 用 Anthropic Java SDK 注册工具（API 形态示意，非项目部署代码）",
+    "lang": "java",
+    "chapter_file": "chapter-016.md",
+    "line": 187,
+    "extracted_file": "src\\代码清单16-4_ 用 Anthropic Java SDK 注册工具（API 形态示意，非项目部署代码）.java",
+    "source": null
+  },
+  {
+    "title": "代码清单16-5: Tool Constraints配置示例",
+    "lang": "json",
+    "chapter_file": "chapter-016.md",
+    "line": 254,
+    "extracted_file": "src\\代码清单16-5_ Tool Constraints配置示例.json",
+    "source": null
+  },
+  {
+    "title": "代码清单16-6: 只读查询模式的工具约束",
+    "lang": "json",
+    "chapter_file": "chapter-016.md",
+    "line": 270,
+    "extracted_file": "src\\代码清单16-6_ 只读查询模式的工具约束.json",
+    "source": null
+  },
+  {
+    "title": "代码清单16-7: 沙箱执行模式的工具约束",
+    "lang": "json",
+    "chapter_file": "chapter-016.md",
+    "line": 282,
+    "extracted_file": "src\\代码清单16-7_ 沙箱执行模式的工具约束.json",
+    "source": null
+  },
+  {
+    "title": "代码清单16-8: 上下文预加载——把报销单+审批记录拼进 user prompt（节选自 ApprovalOpinionService.buildUserPrompt）",
+    "lang": "java",
+    "chapter_file": "chapter-016.md",
+    "line": 335,
+    "extracted_file": "src\\代码清单16-8_ 上下文预加载——把报销单+审批记录拼进 user prompt（节选自 ApprovalOpinionService.buildUserPrompt）.java",
+    "source": null
+  },
+  {
+    "title": "代码清单16-13: 预加载策略选择决策树",
+    "lang": "text",
+    "chapter_file": "chapter-016.md",
+    "line": 382,
+    "extracted_file": "src\\代码清单16-13_ 预加载策略选择决策树.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-9: 验证-修复循环（节选自 ApprovalOpinionService.generateAndSave）",
+    "lang": "java",
+    "chapter_file": "chapter-016.md",
+    "line": 416,
+    "extracted_file": "src\\代码清单16-9_ 验证-修复循环（节选自 ApprovalOpinionService.generateAndSave）.java",
+    "source": null
+  },
+  {
+    "title": "代码清单16-10: 结构化输出目标 record（节选自 ApprovalOpinion）",
+    "lang": "java",
+    "chapter_file": "chapter-016.md",
+    "line": 470,
+    "extracted_file": "src\\代码清单16-10_ 结构化输出目标 record（节选自 ApprovalOpinion）.java",
+    "source": null
+  },
+  {
+    "title": "代码清单16-11: 优化前的反复交互方式（反例）",
+    "lang": "java",
+    "chapter_file": "chapter-016.md",
+    "line": 499,
+    "extracted_file": "src\\代码清单16-11_ 优化前的反复交互方式（反例）.java",
+    "source": null
+  },
+  {
+    "title": "代码清单16-12: 优化后的精准控制方式（对齐 ApprovalOpinionService）",
+    "lang": "java",
+    "chapter_file": "chapter-016.md",
+    "line": 520,
+    "extracted_file": "src\\代码清单16-12_ 优化后的精准控制方式（对齐 ApprovalOpinionService）.java",
+    "source": null
+  },
+  {
+    "title": "代码清单17-1: 规划子代理（.claude/agents/planner.md）",
+    "lang": "markdown",
+    "chapter_file": "chapter-017.md",
+    "line": 91,
+    "extracted_file": "src\\代码清单17-1_ 规划子代理（.claude_agents_planner.md）.md",
+    "source": null
+  },
+  {
+    "title": "代码清单17-2: 辅导子代理（.claude/agents/tutor.md）",
+    "lang": "markdown",
+    "chapter_file": "chapter-017.md",
+    "line": 123,
+    "extracted_file": "src\\代码清单17-2_ 辅导子代理（.claude_agents_tutor.md）.md",
+    "source": null
+  },
+  {
+    "title": "代码清单17-3: 评估子代理（.claude/agents/evaluator.md）",
+    "lang": "markdown",
+    "chapter_file": "chapter-017.md",
+    "line": 144,
+    "extracted_file": "src\\代码清单17-3_ 评估子代理（.claude_agents_evaluator.md）.md",
+    "source": null
+  },
+  {
+    "title": "代码清单17-4: 在主会话中显式编排三代理",
+    "lang": "text",
+    "chapter_file": "chapter-017.md",
+    "line": 168,
+    "extracted_file": "src\\代码清单17-4_ 在主会话中显式编排三代理.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-1: 主会话作为协调者，在三子代理间显式传递上下文",
+    "lang": "text",
+    "chapter_file": "chapter-018.md",
+    "line": 58,
+    "extracted_file": "src\\代码清单18-1_ 主会话作为协调者，在三子代理间显式传递上下文.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-2: subagent 路径下的消息流（伪结构）",
+    "lang": "text",
+    "chapter_file": "chapter-018.md",
+    "line": 85,
+    "extracted_file": "src\\代码清单18-2_ subagent 路径下的消息流（伪结构）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-3: 启用 agent teams（macOS/Linux）",
+    "lang": "bash",
+    "chapter_file": "chapter-018.md",
+    "line": 108,
+    "extracted_file": "src\\代码清单18-3_ 启用 agent teams（macOS_Linux）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单18-4: Spawn 三个队友复用第 17 章的子代理定义",
+    "lang": "text",
+    "chapter_file": "chapter-018.md",
+    "line": 121,
+    "extracted_file": "src\\代码清单18-4_ Spawn 三个队友复用第 17 章的子代理定义.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-5: 查看 agent teams 的共享任务列表",
+    "lang": "bash",
+    "chapter_file": "chapter-018.md",
+    "line": 144,
+    "extracted_file": "src\\代码清单18-5_ 查看 agent teams 的共享任务列表.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单18-6: 关闭某个队友",
+    "lang": "text",
+    "chapter_file": "chapter-018.md",
+    "line": 170,
+    "extracted_file": "src\\代码清单18-6_ 关闭某个队友.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-7: ai-tutoring星型总线数据流",
+    "lang": "text",
+    "chapter_file": "chapter-018.md",
+    "line": 234,
+    "extracted_file": "src\\代码清单18-7_ ai-tutoring星型总线数据流.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-1: 团队级 CLAUDE.md 最小骨架",
+    "lang": "markdown",
+    "chapter_file": "chapter-019.md",
+    "line": 59,
+    "extracted_file": "src\\代码清单19-1_ 团队级 CLAUDE.md 最小骨架.md",
+    "source": null
+  },
+  {
+    "title": "代码清单19-2: .claude/rules/api-layer.md",
+    "lang": "markdown",
+    "chapter_file": "chapter-019.md",
+    "line": 94,
+    "extracted_file": "src\\代码清单19-2_ .claude_rules_api-layer.md.md",
+    "source": null
+  },
+  {
+    "title": "代码清单19-3: 带持久记忆的子代理（planner.md 片段）",
+    "lang": "markdown",
+    "chapter_file": "chapter-019.md",
+    "line": 158,
+    "extracted_file": "src\\代码清单19-3_ 带持久记忆的子代理（planner.md 片段）.md",
+    "source": null
+  },
+  {
+    "title": "代码清单19-4: .claude/skills/release-checklist/SKILL.md",
+    "lang": "markdown",
+    "chapter_file": "chapter-019.md",
+    "line": 203,
+    "extracted_file": "src\\代码清单19-4_ .claude_skills_release-checklist_SKILL.md.md",
+    "source": null
+  },
+  {
+    "title": "代码清单19-5: settings.json 中配置 claudeMdExcludes",
+    "lang": "json",
+    "chapter_file": "chapter-019.md",
+    "line": 259,
+    "extracted_file": "src\\代码清单19-5_ settings.json 中配置 claudeMdExcludes.json",
+    "source": null
+  },
+  {
+    "title": "代码清单20-1: .claude/settings.json（项目级，入 git）",
+    "lang": "json",
+    "chapter_file": "chapter-020.md",
+    "line": 67,
+    "extracted_file": "src\\代码清单20-1_ .claude_settings.json（项目级，入 git）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单20-2: .claude/settings.json hooks 片段",
+    "lang": "json",
+    "chapter_file": "chapter-020.md",
+    "line": 150,
+    "extracted_file": "src\\代码清单20-2_ .claude_settings.json hooks 片段.json",
+    "source": null
+  },
+  {
+    "title": "代码清单20-3: Managed Settings（组织级强制下发）",
+    "lang": "json",
+    "chapter_file": "chapter-020.md",
+    "line": 242,
+    "extracted_file": "src\\代码清单20-3_ Managed Settings（组织级强制下发）.json",
+    "source": null
+  }
+]
