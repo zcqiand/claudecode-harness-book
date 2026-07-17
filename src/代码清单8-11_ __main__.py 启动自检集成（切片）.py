@@ -1,4 +1,3 @@
-# 摘自 code/text-adventure-rpg/src/text_adventure_rpg/__main__.py
 
 consistency = run_consistency_check()
 if not consistency.passed:

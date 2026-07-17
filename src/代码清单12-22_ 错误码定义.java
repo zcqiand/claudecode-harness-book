@@ -1,4 +1,3 @@
-// 摘自 code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/exception/
 // 错误码体系用 BusinessException 基类 + 子类封装，httpStatus 字段告诉
 // GlobalExceptionHandler 应该返回什么状态码
 

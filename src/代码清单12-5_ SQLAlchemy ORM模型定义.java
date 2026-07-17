@@ -1,4 +1,3 @@
-// 摘自 code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/entity/ExpenseReport.java
 package com.zcqiand.expense.entity;
 
 import jakarta.persistence.*;

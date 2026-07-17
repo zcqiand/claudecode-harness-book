@@ -1,4 +1,3 @@
-// 摘自 ExpenseReportController.java
 @GetMapping("/{id}")
 @Operation(summary = "按 ID 查报销单")
 public ApiResponse<ExpenseReport> get(@PathVariable Long id) {

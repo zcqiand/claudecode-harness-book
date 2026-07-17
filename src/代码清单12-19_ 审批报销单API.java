@@ -1,4 +1,3 @@
-// 摘自 ExpenseReportController.java + ExpenseService.java（审批状态机核心）
 @PostMapping("/{id}/approve")
 @Operation(summary = "审批报销单：SUBMITTED → APPROVED 或 REJECTED")
 public ApiResponse<ExpenseReport> approve(@PathVariable Long id,

@@ -1,4 +1,3 @@
--- 摘自 code/expense-reimbursement/backend/src/main/resources/db/migration/V2__add_approval_record.sql
 CREATE TABLE approval_record (
     id              BIGSERIAL PRIMARY KEY,
     expense_id      BIGINT NOT NULL REFERENCES expense_report(id),

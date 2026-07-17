@@ -1,4 +1,3 @@
-# 摘自 code/text-adventure-rpg/src/text_adventure_rpg/validators.py
 
 @dataclass
 class CheckReport:

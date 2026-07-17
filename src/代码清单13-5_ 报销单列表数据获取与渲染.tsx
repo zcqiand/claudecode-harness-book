@@ -1,4 +1,3 @@
-// 摘自 Dashboard.tsx——列表渲染与 API 封装分离
 // API 调用集中在 src/api/expense.ts，组件不直接 fetch
 {reports.length === 0 ? (
   <p>暂无报销单</p>

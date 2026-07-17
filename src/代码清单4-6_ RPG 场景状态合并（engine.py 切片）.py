@@ -1,4 +1,3 @@
-# 摘自 code/text-adventure-rpg/src/text_adventure_rpg/engine.py
 
 def perceive(self) -> str:
     """环节 1：把当前环境信息整理成文本快照。

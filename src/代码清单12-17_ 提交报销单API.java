@@ -1,4 +1,3 @@
-// 摘自 code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/controller/ExpenseReportController.java
 @PostMapping("/{id}/submit")
 @Operation(summary = "提交报销单：DRAFT → SUBMITTED")
 public ApiResponse<ExpenseReport> submit(@PathVariable Long id) {

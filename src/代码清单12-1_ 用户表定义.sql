@@ -1,4 +1,3 @@
--- 摘自 code/expense-reimbursement/backend/src/main/resources/db/migration/V1__init_expense_report.sql
 -- 用户表骨架（项目当前阶段把 applicant_id / approver_id 简化为 BIGINT，
 -- 第 12 章后续扩展会把它建出来作为独立 user 表）
 CREATE TABLE app_user (

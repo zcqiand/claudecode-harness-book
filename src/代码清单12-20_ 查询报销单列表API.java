@@ -1,4 +1,3 @@
-// 摘自 ExpenseReportController.java
 @GetMapping
 @Operation(summary = "列出所有报销单")
 public ApiResponse<List<ExpenseReport>> list() {

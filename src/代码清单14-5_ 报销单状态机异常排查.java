@@ -1,5 +1,4 @@
 // 状态机异常排查——在 ExpenseServiceTests 里加复现测试，让 JUnit 帮你定位
-// 摘自 code/expense-reimbursement/backend/src/test/java/com/zcqiand/expense/service/ExpenseServiceTests.java
 @Test
 @DisplayName("approve 大额: 跳过 MANAGER 直接 FINANCE_DIRECTOR 报 400")
 void approveLargeAmountSkipsManagerThrows() {

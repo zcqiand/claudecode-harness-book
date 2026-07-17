@@ -1,5 +1,4 @@
 // React 用 useEffect + useState 替代 vanilla JS 的 fetch + innerHTML
-// 详见 code/expense-reimbursement/frontend/src/pages/Dashboard.tsx
 useEffect(() => {
   expenseApi.list()
     .then(setReports)

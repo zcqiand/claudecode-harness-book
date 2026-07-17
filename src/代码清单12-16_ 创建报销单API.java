@@ -1,4 +1,3 @@
-// 摘自 code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/controller/ExpenseReportController.java
 @PostMapping
 @Operation(summary = "创建报销单（DRAFT 状态）")
 public ApiResponse<ExpenseReport> create(@RequestBody CreateExpenseRequest request) {

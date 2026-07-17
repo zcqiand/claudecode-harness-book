@@ -1,4 +1,3 @@
--- 摘自 code/expense-reimbursement/backend/src/main/resources/db/migration/V1__init_expense_report.sql
 CREATE TABLE expense_report (
     id            BIGSERIAL PRIMARY KEY,
     applicant_id  BIGINT NOT NULL,

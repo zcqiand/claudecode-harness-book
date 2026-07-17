@@ -1,4 +1,3 @@
-# 摘自 code/text-adventure-rpg/src/text_adventure_rpg/persistence.py
 
 def save_game(state: GameState, slot: str = "default", save_dir: Path | None = None) -> Path:
     """把 GameState 持久化到 <save_dir>/<slot>.json，返回最终文件路径。

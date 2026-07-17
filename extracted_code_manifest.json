@@ -235,7 +235,7 @@
     "title": "代码清单4-7: RPG游戏的CLAUDE.md示例",
     "lang": "markdown",
     "chapter_file": "chapter-004.md",
-    "line": 429,
+    "line": 428,
     "extracted_file": "src\\代码清单4-7_ RPG游戏的CLAUDE.md示例.md",
     "source": null
   },
@@ -523,7 +523,7 @@
     "title": "代码清单8-11: __main__.py 启动自检集成（切片）",
     "lang": "python",
     "chapter_file": "chapter-008.md",
-    "line": 422,
+    "line": 421,
     "extracted_file": "src\\代码清单8-11_ __main__.py 启动自检集成（切片）.py",
     "source": "code/text-adventure-rpg/src/text_adventure_rpg/__main__.py"
   },
@@ -531,7 +531,7 @@
     "title": "代码清单8-11: settings.json权限配置示例",
     "lang": "json",
     "chapter_file": "chapter-008.md",
-    "line": 470,
+    "line": 468,
     "extracted_file": "src\\代码清单8-11_ settings.json权限配置示例.json",
     "source": null
   },
@@ -539,7 +539,7 @@
     "title": "代码清单8-12: 路径白名单配置（项目真实 settings.json 切片）",
     "lang": "json",
     "chapter_file": "chapter-008.md",
-    "line": 492,
+    "line": 490,
     "extracted_file": "src\\代码清单8-12_ 路径白名单配置（项目真实 settings.json 切片）.json",
     "source": "code/text-adventure-rpg/.claude/settings.json"
   },
@@ -547,7 +547,7 @@
     "title": "代码清单8-13: 敏感文件修改确认模板",
     "lang": "markdown",
     "chapter_file": "chapter-008.md",
-    "line": 521,
+    "line": 519,
     "extracted_file": "src\\代码清单8-13_ 敏感文件修改确认模板.md",
     "source": null
   },
@@ -555,7 +555,7 @@
     "title": "代码清单8-14: CLAUDE.md 敏感文件保护配置",
     "lang": "markdown",
     "chapter_file": "chapter-008.md",
-    "line": 545,
+    "line": 543,
     "extracted_file": "src\\代码清单8-14_ CLAUDE.md 敏感文件保护配置.md",
     "source": null
   },
@@ -563,7 +563,7 @@
     "title": "代码清单8-15: persistence.py 原子写入（切片）",
     "lang": "python",
     "chapter_file": "chapter-008.md",
-    "line": 563,
+    "line": 561,
     "extracted_file": "src\\代码清单8-15_ persistence.py 原子写入（切片）.py",
     "source": "code/text-adventure-rpg/src/text_adventure_rpg/persistence.py"
   },
@@ -643,7 +643,7 @@
     "title": "代码清单11-5: 财务报销系统 .claude/settings.json 权限配置",
     "lang": "json",
     "chapter_file": "chapter-011.md",
-    "line": 530,
+    "line": 529,
     "extracted_file": "src\\代码清单11-5_ 财务报销系统 .claude_settings.json 权限配置.json",
     "source": null
   },
@@ -651,7 +651,7 @@
     "title": "代码清单11-6: 模块级上下文分离配置",
     "lang": "markdown",
     "chapter_file": "chapter-011.md",
-    "line": 567,
+    "line": 566,
     "extracted_file": "src\\代码清单11-6_ 模块级上下文分离配置.md",
     "source": null
   },
@@ -659,7 +659,7 @@
     "title": "代码清单11-7: code/expense-reimbursement/ 阶段 1 目录树",
     "lang": "text",
     "chapter_file": "chapter-011.md",
-    "line": 600,
+    "line": 599,
     "extracted_file": "src\\代码清单11-7_ code_expense-reimbursement_ 阶段 1 目录树.txt",
     "source": null
   },
@@ -675,7 +675,7 @@
     "title": "代码清单12-2: 报销单表定义",
     "lang": "sql",
     "chapter_file": "chapter-012.md",
-    "line": 64,
+    "line": 63,
     "extracted_file": "src\\代码清单12-2_ 报销单表定义.sql",
     "source": "code/expense-reimbursement/backend/src/main/resources/db/migration/V1__init_expense_report.sql"
   },
@@ -683,7 +683,7 @@
     "title": "代码清单12-3: 报销明细表定义",
     "lang": "sql",
     "chapter_file": "chapter-012.md",
-    "line": 87,
+    "line": 85,
     "extracted_file": "src\\代码清单12-3_ 报销明细表定义.sql",
     "source": null
   },
@@ -691,7 +691,7 @@
     "title": "代码清单12-4: 审批记录表定义",
     "lang": "sql",
     "chapter_file": "chapter-012.md",
-    "line": 107,
+    "line": 105,
     "extracted_file": "src\\代码清单12-4_ 审批记录表定义.sql",
     "source": "code/expense-reimbursement/backend/src/main/resources/db/migration/V2__add_approval_record.sql"
   },
@@ -699,7 +699,7 @@
     "title": "代码清单12-23: 原生SQL插入报销单（ORM出现前的写法）",
     "lang": "sql",
     "chapter_file": "chapter-012.md",
-    "line": 171,
+    "line": 168,
     "extracted_file": "src\\代码清单12-23_ 原生SQL插入报销单（ORM出现前的写法）.sql",
     "source": null
   },
@@ -707,7 +707,7 @@
     "title": "代码清单12-5: SQLAlchemy ORM模型定义",
     "lang": "java",
     "chapter_file": "chapter-012.md",
-    "line": 179,
+    "line": 176,
     "extracted_file": "src\\代码清单12-5_ SQLAlchemy ORM模型定义.java",
     "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/entity/ExpenseReport.java"
   },
@@ -715,7 +715,7 @@
     "title": "代码清单12-6: Flask-Migrate初始化与迁移",
     "lang": "bash",
     "chapter_file": "chapter-012.md",
-    "line": 239,
+    "line": 235,
     "extracted_file": "src\\代码清单12-6_ Flask-Migrate初始化与迁移.sh",
     "source": null
   },
@@ -723,7 +723,7 @@
     "title": "代码清单12-7: 错误响应格式",
     "lang": "json",
     "chapter_file": "chapter-012.md",
-    "line": 325,
+    "line": 321,
     "extracted_file": "src\\代码清单12-7_ 错误响应格式.json",
     "source": null
   },
@@ -731,7 +731,7 @@
     "title": "代码清单12-8: 创建报销单请求",
     "lang": "json",
     "chapter_file": "chapter-012.md",
-    "line": 341,
+    "line": 337,
     "extracted_file": "src\\代码清单12-8_ 创建报销单请求.json",
     "source": null
   },
@@ -739,7 +739,7 @@
     "title": "代码清单12-9: 创建报销单响应",
     "lang": "json",
     "chapter_file": "chapter-012.md",
-    "line": 363,
+    "line": 359,
     "extracted_file": "src\\代码清单12-9_ 创建报销单响应.json",
     "source": null
   },
@@ -747,7 +747,7 @@
     "title": "代码清单12-10: 查询报销单响应",
     "lang": "json",
     "chapter_file": "chapter-012.md",
-    "line": 392,
+    "line": 388,
     "extracted_file": "src\\代码清单12-10_ 查询报销单响应.json",
     "source": null
   },
@@ -755,7 +755,7 @@
     "title": "代码清单12-11: 提交报销单响应",
     "lang": "json",
     "chapter_file": "chapter-012.md",
-    "line": 435,
+    "line": 431,
     "extracted_file": "src\\代码清单12-11_ 提交报销单响应.json",
     "source": null
   },
@@ -763,7 +763,7 @@
     "title": "代码清单12-12: 审批报销单请求",
     "lang": "json",
     "chapter_file": "chapter-012.md",
-    "line": 446,
+    "line": 442,
     "extracted_file": "src\\代码清单12-12_ 审批报销单请求.json",
     "source": null
   },
@@ -771,7 +771,7 @@
     "title": "代码清单12-13: 审批报销单响应",
     "lang": "json",
     "chapter_file": "chapter-012.md",
-    "line": 453,
+    "line": 449,
     "extracted_file": "src\\代码清单12-13_ 审批报销单响应.json",
     "source": null
   },
@@ -779,7 +779,7 @@
     "title": "代码清单12-14: 查询报销单列表响应",
     "lang": "json",
     "chapter_file": "chapter-012.md",
-    "line": 479,
+    "line": 475,
     "extracted_file": "src\\代码清单12-14_ 查询报销单列表响应.json",
     "source": null
   },
@@ -787,7 +787,7 @@
     "title": "代码清单12-15: Flask应用初始化",
     "lang": "yaml",
     "chapter_file": "chapter-012.md",
-    "line": 521,
+    "line": 517,
     "extracted_file": "src\\代码清单12-15_ Flask应用初始化.yml",
     "source": "code/expense-reimbursement/backend/src/main/resources/application.yml"
   },
@@ -795,7 +795,7 @@
     "title": "代码清单12-16: 创建报销单API",
     "lang": "java",
     "chapter_file": "chapter-012.md",
-    "line": 549,
+    "line": 544,
     "extracted_file": "src\\代码清单12-16_ 创建报销单API.java",
     "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/controller/ExpenseReportController.java"
   },
@@ -803,7 +803,7 @@
     "title": "代码清单12-17: 提交报销单API",
     "lang": "java",
     "chapter_file": "chapter-012.md",
-    "line": 569,
+    "line": 563,
     "extracted_file": "src\\代码清单12-17_ 提交报销单API.java",
     "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/controller/ExpenseReportController.java"
   },
@@ -811,7 +811,7 @@
     "title": "代码清单12-18: ORM模型的to_dict方法",
     "lang": "java",
     "chapter_file": "chapter-012.md",
-    "line": 592,
+    "line": 585,
     "extracted_file": "src\\代码清单12-18_ ORM模型的to_dict方法.java",
     "source": null
   },
@@ -819,7 +819,7 @@
     "title": "代码清单12-19: 审批报销单API",
     "lang": "java",
     "chapter_file": "chapter-012.md",
-    "line": 630,
+    "line": 623,
     "extracted_file": "src\\代码清单12-19_ 审批报销单API.java",
     "source": null
   },
@@ -827,7 +827,7 @@
     "title": "代码清单12-20: 查询报销单列表API",
     "lang": "java",
     "chapter_file": "chapter-012.md",
-    "line": 665,
+    "line": 657,
     "extracted_file": "src\\代码清单12-20_ 查询报销单列表API.java",
     "source": null
   },
@@ -835,7 +835,7 @@
     "title": "代码清单12-21: 查询单个报销单API",
     "lang": "java",
     "chapter_file": "chapter-012.md",
-    "line": 681,
+    "line": 672,
     "extracted_file": "src\\代码清单12-21_ 查询单个报销单API.java",
     "source": null
   },
@@ -843,7 +843,7 @@
     "title": "代码清单12-22: 错误码定义",
     "lang": "java",
     "chapter_file": "chapter-012.md",
-    "line": 758,
+    "line": 748,
     "extracted_file": "src\\代码清单12-22_ 错误码定义.java",
     "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/exception/BusinessException.java"
   },
@@ -852,14 +852,14 @@
     "lang": "tsx",
     "chapter_file": "chapter-013.md",
     "line": 49,
-    "extracted_file": "src\\代码清单13-1_ 工作台页面基础结构.txt",
+    "extracted_file": "src\\代码清单13-1_ 工作台页面基础结构.tsx",
     "source": "code/expense-reimbursement/frontend/src/pages/Dashboard.tsx"
   },
   {
     "title": "代码清单13-2: 工作台样式定义",
     "lang": "css",
     "chapter_file": "chapter-013.md",
-    "line": 66,
+    "line": 65,
     "extracted_file": "src\\代码清单13-2_ 工作台样式定义.css",
     "source": "code/expense-reimbursement/frontend/src/styles.css"
   },
@@ -867,15 +867,15 @@
     "title": "代码清单13-3: 统计卡片数据获取与渲染",
     "lang": "tsx",
     "chapter_file": "chapter-013.md",
-    "line": 118,
-    "extracted_file": "src\\代码清单13-3_ 统计卡片数据获取与渲染.txt",
+    "line": 116,
+    "extracted_file": "src\\代码清单13-3_ 统计卡片数据获取与渲染.tsx",
     "source": "code/expense-reimbursement/frontend/src/pages/Dashboard.tsx"
   },
   {
     "title": "代码清单13-4: 统计卡片样式",
     "lang": "css",
     "chapter_file": "chapter-013.md",
-    "line": 139,
+    "line": 136,
     "extracted_file": "src\\代码清单13-4_ 统计卡片样式.css",
     "source": null
   },
@@ -883,15 +883,15 @@
     "title": "代码清单13-5: 报销单列表数据获取与渲染",
     "lang": "tsx",
     "chapter_file": "chapter-013.md",
-    "line": 149,
-    "extracted_file": "src\\代码清单13-5_ 报销单列表数据获取与渲染.txt",
+    "line": 146,
+    "extracted_file": "src\\代码清单13-5_ 报销单列表数据获取与渲染.tsx",
     "source": "code/expense-reimbursement/frontend/src/pages/Dashboard.tsx"
   },
   {
     "title": "代码清单13-6: 报销单列表样式",
     "lang": "css",
     "chapter_file": "chapter-013.md",
-    "line": 171,
+    "line": 167,
     "extracted_file": "src\\代码清单13-6_ 报销单列表样式.css",
     "source": "code/expense-reimbursement/frontend/src/styles.css"
   },
@@ -899,47 +899,47 @@
     "title": "代码清单13-7: 表单状态管理",
     "lang": "tsx",
     "chapter_file": "chapter-013.md",
-    "line": 197,
-    "extracted_file": "src\\代码清单13-7_ 表单状态管理.txt",
+    "line": 193,
+    "extracted_file": "src\\代码清单13-7_ 表单状态管理.tsx",
     "source": "code/expense-reimbursement/frontend/src/pages/SubmitForm.tsx"
   },
   {
     "title": "代码清单13-8: 表单验证",
     "lang": "tsx",
     "chapter_file": "chapter-013.md",
-    "line": 216,
-    "extracted_file": "src\\代码清单13-8_ 表单验证.txt",
+    "line": 212,
+    "extracted_file": "src\\代码清单13-8_ 表单验证.tsx",
     "source": "code/expense-reimbursement/frontend/src/pages/SubmitForm.tsx"
   },
   {
     "title": "代码清单13-9: 表单提交",
     "lang": "tsx",
     "chapter_file": "chapter-013.md",
-    "line": 236,
-    "extracted_file": "src\\代码清单13-9_ 表单提交.txt",
+    "line": 232,
+    "extracted_file": "src\\代码清单13-9_ 表单提交.tsx",
     "source": "code/expense-reimbursement/frontend/src/pages/SubmitForm.tsx"
   },
   {
     "title": "代码清单13-10: 待审批列表获取与渲染",
     "lang": "tsx",
     "chapter_file": "chapter-013.md",
-    "line": 274,
-    "extracted_file": "src\\代码清单13-10_ 待审批列表获取与渲染.txt",
+    "line": 270,
+    "extracted_file": "src\\代码清单13-10_ 待审批列表获取与渲染.tsx",
     "source": "code/expense-reimbursement/frontend/src/pages/Approval.tsx"
   },
   {
     "title": "代码清单13-11: 审批对话框",
     "lang": "tsx",
     "chapter_file": "chapter-013.md",
-    "line": 283,
-    "extracted_file": "src\\代码清单13-11_ 审批对话框.txt",
+    "line": 279,
+    "extracted_file": "src\\代码清单13-11_ 审批对话框.tsx",
     "source": "code/expense-reimbursement/frontend/src/pages/Approval.tsx"
   },
   {
     "title": "代码清单13-12: 审批对话框样式",
     "lang": "css",
     "chapter_file": "chapter-013.md",
-    "line": 299,
+    "line": 295,
     "extracted_file": "src\\代码清单13-12_ 审批对话框样式.css",
     "source": "code/expense-reimbursement/frontend/src/styles.css"
   },
@@ -947,8 +947,8 @@
     "title": "代码清单13-13: 组件模块化示例",
     "lang": "tsx",
     "chapter_file": "chapter-013.md",
-    "line": 361,
-    "extracted_file": "src\\代码清单13-13_ 组件模块化示例.txt",
+    "line": 357,
+    "extracted_file": "src\\代码清单13-13_ 组件模块化示例.tsx",
     "source": "code/expense-reimbursement/frontend/src/App.tsx"
   },
   {
@@ -963,7 +963,7 @@
     "title": "代码清单14-2: Claude Code调试提示词模板",
     "lang": "text",
     "chapter_file": "chapter-014.md",
-    "line": 134,
+    "line": 133,
     "extracted_file": "src\\代码清单14-2_ Claude Code调试提示词模板.txt",
     "source": null
   },
@@ -971,7 +971,7 @@
     "title": "代码清单14-3: 错误信息提取脚本",
     "lang": "bash",
     "chapter_file": "chapter-014.md",
-    "line": 186,
+    "line": 185,
     "extracted_file": "src\\代码清单14-3_ 错误信息提取脚本.sh",
     "source": null
   },
@@ -979,7 +979,7 @@
     "title": "代码清单14-4: 调试循环示例",
     "lang": "java",
     "chapter_file": "chapter-014.md",
-    "line": 244,
+    "line": 243,
     "extracted_file": "src\\代码清单14-4_ 调试循环示例.java",
     "source": null
   },
@@ -987,7 +987,7 @@
     "title": "代码清单14-5: 报销单状态机异常排查",
     "lang": "java",
     "chapter_file": "chapter-014.md",
-    "line": 290,
+    "line": 289,
     "extracted_file": "src\\代码清单14-5_ 报销单状态机异常排查.java",
     "source": "code/expense-reimbursement/backend/src/test/java/com/zcqiand/expense/service/ExpenseServiceTests.java"
   },
@@ -995,7 +995,7 @@
     "title": "代码清单14-6: 外键约束错误排查",
     "lang": "java",
     "chapter_file": "chapter-014.md",
-    "line": 309,
+    "line": 307,
     "extracted_file": "src\\代码清单14-6_ 外键约束错误排查.java",
     "source": null
   },
@@ -1003,7 +1003,7 @@
     "title": "代码清单14-7: 金额精度问题排查（假设性教学：若有人误把 amount 改成 double）",
     "lang": "java",
     "chapter_file": "chapter-014.md",
-    "line": 330,
+    "line": 328,
     "extracted_file": "src\\代码清单14-7_ 金额精度问题排查（假设性教学：若有人误把 amount 改成 double）.java",
     "source": null
   },
