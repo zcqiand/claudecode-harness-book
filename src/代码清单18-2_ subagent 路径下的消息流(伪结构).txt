@@ -1,0 +1,4 @@
+[消息1] 主会话 → planner    : payload = 学生画像
+[消息2] 主会话 → tutor      : payload = phases[0](来自 planner 输出)
+[消息3] 主会话 → evaluator  : payload = 学生答题结果 + tutor 给出的练习题
+[消息4] 主会话 → planner    : payload = evaluator 的评估建议 + 原 phases[1]

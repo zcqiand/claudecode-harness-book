@@ -1,14 +1,14 @@
 学生提问
    │
    ▼
-orchestrator（中心枢纽，星型总线）
+orchestrator(中心枢纽,星型总线)
    │
    ├─ 1. 调 run_planner → 产出 LearningPlan
    │        │
-   │        └─ 经 SharedMemory 传给下一步（不直接给 tutor）
+   │        └─ 经 SharedMemory 传给下一步(不直接给 tutor)
    │
    ├─ 2. 调 run_tutor_step × N → 产出 Lesson 列表
    │        │
-   │        └─ 累积进 SharedMemory.lessons（不直接给 evaluator）
+   │        └─ 累积进 SharedMemory.lessons(不直接给 evaluator)
    │
    └─ 3. 调 run_evaluator → 读 plan + lessons_summary → 产出 Evaluation

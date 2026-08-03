@@ -9,5 +9,5 @@ def should_allow_operation(operation, context):
     if within_trusted_scope(operation, context):
         return allow_with_logging(operation)
     
-    # 3. 标准操作，正常执行
+    # 3. 标准操作,正常执行
     return allow(operation)

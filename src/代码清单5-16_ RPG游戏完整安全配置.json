@@ -28,7 +28,7 @@
         "action": "confirm",
         "config": {
           "always_confirm": true,
-          "message": "你正在删除文件，这可能是不可逆操作。确认继续吗？"
+          "message": "你正在删除文件,这可能是不可逆操作。确认继续吗?"
         }
       }
     ],

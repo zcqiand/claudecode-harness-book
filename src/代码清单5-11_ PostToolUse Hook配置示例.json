@@ -15,7 +15,7 @@
         "tool": "Rm",
         "action": "confirm",
         "config": {
-          "message": "检测到删除操作，是否确认？"
+          "message": "检测到删除操作,是否确认?"
         }
       }
     ]

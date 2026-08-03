@@ -1,0 +1,4 @@
+{
+    "action": "approve",  // approve 或 reject
+    "comment": "同意报销，请财务处理"
+}
