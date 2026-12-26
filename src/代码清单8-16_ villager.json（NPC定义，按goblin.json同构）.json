@@ -1,9 +1,0 @@
-{
-  "id": "villager",
-  "name": "拄拐的老村民",
-  "description": "他眼神浑浊，腰间挂着半个干瘪的酒囊，看起来像是从更深的林子里逃出来的。",
-  "hp": 1,
-  "attack": 0,
-  "defeat_message": "（这是个非战斗 NPC，正常游戏流程不会触发此消息。）",
-  "victory_message": "（同上。）"
-}

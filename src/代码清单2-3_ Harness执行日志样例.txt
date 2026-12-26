@@ -1,6 +1,0 @@
-[INFO] 加载项目上下文：config.json, package.json
-[INFO] 执行端口修改：3000 → 8080
-[INFO] 验证config.json修改成功
-[INFO] 检测到package.json中包含旧端口
-[INFO] 同步修改package.json
-[SUCCESS] 任务完成，修改了2个文件

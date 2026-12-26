@@ -42,6 +42,6 @@ text-rpg
 
 ```
 src/
-├── 代码清单1-* … 代码清单20-*   # 第 1-20 章，共 166 个清单文件（命名「代码清单N-M_ 描述.扩展名」）
+├── 代码清单1-* … 代码清单20-*   # 第 1-20 章，共 152 个清单文件（命名「代码清单N-M_ 描述.扩展名」）
 └── extracted_code_manifest.json   # 全部清单索引（title/lang/chapter_file/line/extracted_file/source）
 ```

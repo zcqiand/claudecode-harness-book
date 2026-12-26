@@ -42,6 +42,6 @@ text-rpg
 
 ```
 src/
-├── 代码清单1-* … 代码清单20-*   # Kapitel 1-20, insgesamt 166 Listing-Dateien (Benennung „代码清单N-M_ 描述.扩展名“, d. h. ListingN-M_description.ext)
+├── 代码清单1-* … 代码清单20-*   # Kapitel 1-20, insgesamt 152 Listing-Dateien (Benennung „代码清单N-M_ 描述.扩展名“, d. h. ListingN-M_description.ext)
 └── extracted_code_manifest.json   # Index aller Listings (title/lang/chapter_file/line/extracted_file/source)
 ```

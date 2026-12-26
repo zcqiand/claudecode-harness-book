@@ -1,8 +1,0 @@
-控制平面：    意图理解 → 计划制定 → 执行 → 反馈验证
-                          ↓
-                    （任务分解在这一环细化）
-                          ↓
-agentic loop： gather context → take action → verify results
-                                    ↓
-                              （TodoWrite/Plan Mode/Skills/subagent
-                                   都服务这一阶段）

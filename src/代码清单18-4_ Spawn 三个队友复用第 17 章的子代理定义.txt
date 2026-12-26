@@ -1,4 +1,0 @@
-Spawn three teammates for the AI learning coaching system:
-one using the planner agent type, one using tutor, one using evaluator.
-Use Sonnet for each. Have them maintain the learning loop until the
-student completes one phase.

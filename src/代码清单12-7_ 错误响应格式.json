@@ -1,7 +1,0 @@
-{
-    "error": {
-        "code": "EXPENSE_NOT_FOUND",
-        "message": "报销单不存在",
-        "detail": "指定的报销单ID 'xxx' 在数据库中未找到"
-    }
-}
