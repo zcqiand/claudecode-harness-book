@@ -1,45 +1,47 @@
-# Harness工程：围绕 Claude Code 构建可靠系统 - 代码清单
+# Harness Engineering: Building Reliable Systems Around Claude Code - Code Listings
 
-## 关于本书
+English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
-《Harness工程：围绕 Claude Code 构建可靠系统》是一本「应用驱动型」的 AI 工程化实战书，首次系统阐述「AI Agent = 模型（Model）+ 工程化能力（Harness）」这一工程公式，教你从「抽卡式交互」走向「可控输出」——问题不在于模型能力，而在于工程化能力。全书 20 章分四卷：控制平面卷通过对比实验与第一性原理建立 Harness 工程认知，讲透上下文治理与权限边界；执行引擎卷深入 Agent Loop 与 Query Loop，覆盖任务分解、多文件协作、错误恢复与持久化；端到端项目卷交付完整的生产级财务报销流程系统；规模化卷进入多代理架构、团队知识管理、成本控制与安全合规。
+## About This Book
 
-技术栈与版本：基于 Claude Code（2026 年 Q2 版本）与 Claude Sonnet 4.6 / Claude Opus 4.7 模型；实战项目横跨 Python 3.10+（文字冒险 RPG 游戏）、Java 21 + Spring Boot 3.3 + React 18 + PostgreSQL 16（财务报销系统）等技术栈，并落地 CI/CD 与多智能体协作实践。
+*Harness Engineering: Building Reliable Systems Around Claude Code* is an application-driven, hands-on book on AI engineering. It is the first to systematically set out the engineering formula "AI Agent = Model + Harness" and teaches you how to move from "gacha-style interaction" to "controllable output" — the problem lies not in model capability but in engineering capability. Its 20 chapters are organized into four volumes: the control-plane volume builds a Harness engineering mindset through controlled experiments and first principles and explains context governance and permission boundaries in depth; the execution-engine volume goes deep into the Agent Loop and Query Loop, covering task decomposition, multi-file collaboration, error recovery, and persistence; the end-to-end project volume delivers a complete production-grade expense reimbursement workflow system; and the scale volume moves into multi-agent architecture, team knowledge management, cost control, and security compliance.
 
-目标读者：面向大学生就业群体与转型程序员——具备 Python 编程基础、希望掌握 AI 应用开发实战技能的开发者，以及想在团队与企业环境中规模化、低成本用好 Claude Code 的工程师。读完你将建立「Model + Harness」的认知框架，能交付数据库、API、前端、部署齐备的完整系统，并显著减少 Token 浪费、提高一次成功率。
+Tech stack and versions: based on Claude Code (Q2 2026 release) and the Claude Sonnet 4.6 / Claude Opus 4.7 models. The hands-on projects span Python 3.10+ (a text-adventure RPG game) and Java 21 + Spring Boot 3.3 + React 18 + PostgreSQL 16 (the expense reimbursement system), and put CI/CD and multi-agent collaboration into practice.
 
-## 本书特点
+Target audience: university students entering the job market and programmers in transition — developers with a foundation in Python who want practical AI application development skills, and engineers who want to use Claude Code at scale and at low cost in team and enterprise settings. After reading, you will have a "Model + Harness" mental framework, be able to deliver a complete system with database, API, front end, and deployment, and significantly reduce Token waste and improve first-pass success rates.
 
-**第一，核心方法论创新。** 首次系统阐述「AI Agent = Model + Harness」工程公式，教的不是工具操作手册，而是工程化使用 AI 的完整方法论与思维框架。
+## What Makes This Book Different
 
-**第二，残酷对比实验开局。** 用同一段 Prompt 在「裸 API 调用」与「完整 Harness」两种环境下执行，用数据直观展示结果的天壤之别，让你亲眼看到 Harness 工程的价值。
+**First, an innovation in core methodology.** It is the first to systematically set out the engineering formula "AI Agent = Model + Harness"; what it teaches is not a tool operation manual but a complete methodology and thinking framework for using AI as an engineering discipline.
 
-**第三，三大递进式实战案例。** 文字冒险 RPG 游戏、财务报销流程系统、AI 学习辅导多智能体系统覆盖从个人开发到团队协作的完整场景，每个案例都是完整可运行的项目。
+**Second, it opens with a brutal head-to-head experiment.** The same Prompt is executed in two environments — a "bare API call" and a "full Harness" — and the data shows the vast difference in results at a glance, so you can see the value of Harness engineering for yourself.
 
-**第四，精准控制与成本导向。** 讲解结构化输出、约束声明、上下文预加载等精准控制技巧，并把能力锁进 settings.json、权限、Hooks、headless 模式等可部署配置，收口于成本控制与 Token 经济学，预算有限的团队也能用好 AI。
+**Third, three progressive hands-on cases.** A text-adventure RPG game, an expense reimbursement workflow system, and an AI tutoring multi-agent system cover the full range from solo development to team collaboration, and every case is a complete, runnable project.
 
-## 代码清单说明
+**Fourth, precision control and cost orientation.** It covers precision-control techniques such as structured output, constraint declarations, and context preloading, and locks these capabilities into deployable configurations such as settings.json, permissions, Hooks, and headless mode. It closes with cost control and Token economics, so even teams with limited budgets can use AI well.
 
-本书所有代码清单均收录于本目录，对应书稿中「代码清单 N-M」标题块。
+## About the Code Listings
 
-### 运行环境
+All code listings in this book are collected in this directory and correspond to the "代码清单 N-M" (Listing N-M) caption blocks in the manuscript.
+
+### Environment
 
 ```bash
-# 运行环境：需 Claude Code CLI 与 Python 3.10+（RPG 案例为纯标准库实现，无第三方依赖），先验证两者可用
+# Environment: Claude Code CLI and Python 3.10+ are required (the RPG case uses only the standard library, with no third-party dependencies); first verify that both are available
 claude --version
 python3 --version
-# 运行单个 bash 清单（以第 1 章「原生安装Claude Code」为例）
+# Run a single bash listing (using Chapter 1, "Native Installation of Claude Code", as an example)
 bash "src/代码清单1-3_ 原生安装Claude Code.sh"
-# 运行 Python 清单：进入文字冒险 RPG 工程（text-adventure-rpg）安装后启动
+# Run a Python listing: enter the text-adventure RPG project (text-adventure-rpg), install it, then launch it
 cd text-adventure-rpg
 pip install -e .
 text-rpg
 ```
 
-### 目录结构
+### Directory Structure
 
 ```
 src/
-├── 代码清单1-* … 代码清单20-*   # 第 1-20 章，共 166 个清单文件（命名「代码清单N-M_ 描述.扩展名」）
-└── extracted_code_manifest.json   # 全部清单索引（title/lang/chapter_file/line/extracted_file/source）
+├── 代码清单1-* … 代码清单20-*   # Chapters 1-20, 166 listing files in total (named 「代码清单N-M_ 描述.扩展名」, i.e. ListingN-M_description.ext)
+└── extracted_code_manifest.json   # Index of all listings (title/lang/chapter_file/line/extracted_file/source)
 ```
