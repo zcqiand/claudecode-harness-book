@@ -1,5 +1,12 @@
 # Harness Engineering: Building Reliable Systems Around Claude Code - Code Listings
 
+## 📖 Buy the Book · 购买本书
+
+This repository is the companion code for the book. All editions & purchase links: **[https://author.xiangru.uk/books/harness-engineering](https://author.xiangru.uk/books/harness-engineering)**
+
+- 纸书（天猫）: https://detail.tmall.com/item.htm?id=1102475233548&skuId=6160687352199
+- 纸书（京东）: https://item.jd.com/10239858650948.html
+
 English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
 ## About This Book
